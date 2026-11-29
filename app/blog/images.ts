@@ -278,5 +278,17 @@ export const blogImages: Record<string,BlogImage> = {
   "north-carolina-condo-master-policy-unit-insurance": {
     "src": "/blog/north-carolina-condo-master-policy-unit-insurance.svg",
     "alt": "Conceptual condominium building next to rows for building coverage, unit coverage and deductibles."
+  },
+  "fha-triplex-fourplex-self-sufficiency-north-carolina": {
+    "src": "/blog/fha-triplex-fourplex-self-sufficiency-north-carolina.svg",
+    "alt": "Conceptual triplex with a checklist for market rent, the rent adjustment and the mortgage payment."
+  },
+  "north-carolina-rental-smoke-carbon-monoxide-alarm-checklist": {
+    "src": "/blog/north-carolina-rental-smoke-carbon-monoxide-alarm-checklist.svg",
+    "alt": "Conceptual smoke and carbon monoxide alarm devices beside turnover documentation."
+  },
+  "adjustable-rate-mortgage-first-reset-north-carolina": {
+    "src": "/blog/adjustable-rate-mortgage-first-reset-north-carolina.svg",
+    "alt": "Conceptual stepped rate path beside rows for the starting rate, first adjustment and lifetime cap."
   }
 }

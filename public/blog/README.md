@@ -38,3 +38,9 @@ Original conceptual SVG illustrations using original text and simple shapes. No 
 - usda-guaranteed-loan-seller-credits-commission-north-carolina.svg
 - mortgage-recast-versus-extra-principal-north-carolina.svg
 - north-carolina-condo-master-policy-unit-insurance.svg
+
+### November 29, 2026
+Original conceptual SVG illustrations using original text and simple shapes, with no third-party assets or real property depictions.
+- fha-triplex-fourplex-self-sufficiency-north-carolina.svg
+- north-carolina-rental-smoke-carbon-monoxide-alarm-checklist.svg
+- adjustable-rate-mortgage-first-reset-north-carolina.svg

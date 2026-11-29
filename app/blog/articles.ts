@@ -4320,5 +4320,180 @@ export const articles:Article[] = [
       "Have the lender review the policies before depending on a closing date."
     ],
     "caveat": "Educational checklist only. Your governing documents, policies, lender and advisers control the transaction-specific answers."
+  },
+  {
+    "slug": "fha-triplex-fourplex-self-sufficiency-north-carolina",
+    "title": "Buying a triplex or fourplex with FHA: run the rent test before you offer",
+    "description": "Screen a three- or four-unit North Carolina property for FHA self-sufficiency, then build a separate budget using rent you can actually collect.",
+    "category": "Financing",
+    "tags": [
+      "FHA",
+      "house hacking",
+      "small multifamily",
+      "North Carolina"
+    ],
+    "checklist": [
+      "Confirm property classification and owner occupancy with an FHA lender.",
+      "Ask which payment amount and rent adjustments will be used.",
+      "Keep appraised market rents, in-place rents and collectible cash in separate columns.",
+      "Run a downside budget and align the rent review with the contract timeline."
+    ],
+    "caveat": "Illustrative figures only, not a loan quote, lease opinion or approval. Ask your lender to verify current FHA policy, eligibility, appraisal inputs and payment treatment for the specific loan.",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "sections": [
+      {
+        "title": "Check the property as well as your preapproval",
+        "paragraphs": [
+          "A buyer who plans to live in one unit of a North Carolina triplex or fourplex has two questions: Can I qualify as a borrower, and does this particular property pass the Federal Housing Administration (FHA) rent screen? A preapproval does not answer the second question. Before spending on due diligence, ask your lender to confirm the unit count it expects to use and the payment it will compare with rents.",
+          "Do not rely on a listing that calls a finished basement or detached space a third apartment. Ask for documentation of lawful use, and have the lender confirm how the property is classified. The FHA handbook treats two-unit properties separately from the three- and four-unit self-sufficiency calculation."
+        ],
+        "source": "https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf",
+        "sourceLabel": "HUD Handbook 4000.1, section II.A.1.b.ii(B)"
+      },
+      {
+        "title": "Build the lender’s screen from all units",
+        "paragraphs": [
+          "Under the FHA handbook, start with the appraiser’s market-rent estimate for every unit, including the one you will live in. Reduce that total by whichever is larger: 25% of market rent or the appraiser’s vacancy and maintenance estimate. The resulting monthly rent figure must at least cover the principal, interest, taxes and insurance amount used for the test. Have the lender confirm its payment components and underwriting inputs in writing.",
+          "Say the three units appraise at $1,250, $1,150 and $1,000 a month. That is $3,400 total. If the 25% reduction applies, $850 comes off and $2,550 remains. An illustrative lender-calculated payment of $2,500 clears that screen by $50. If the appraiser uses a 30% allowance, the same rents leave $2,380 and the same payment misses by $120."
+        ],
+        "source": "https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf",
+        "sourceLabel": "HUD Handbook 4000.1, self-sufficiency rental income eligibility"
+      },
+      {
+        "title": "Take your own unit out of the cash budget",
+        "paragraphs": [
+          "If you live in the $1,250 unit, the other two units in the example provide $2,150 a month in potential gross rent at the assumed rents. Against a $2,500 payment, that is a $350 gap before a vacant month, landlord-paid utilities, repairs or reserves. The FHA screen can pass even though your household will need to cover a substantial share of the cost.",
+          "Put existing lease rent, scheduled expiration, recent collections and estimated market rent in separate columns. If a unit is rented below market, carry the actual terms in your base case until you have support for a change. Run one scenario with a vacant unit and one with an unplanned repair, then decide whether the housing cost still works."
+        ]
+      },
+      {
+        "title": "Put the decision before your contract deadline",
+        "paragraphs": [
+          "Keep a one-page file with unit documents, leases, preliminary rent evidence, the lender’s payment worksheet and a downside budget. Ask the lender when a formal appraisal and rent schedule can realistically be available. Discuss North Carolina due diligence dates and fees with your broker and attorney before making the offer.",
+          "If the estimate is close, rerun it at lower rents or higher taxes and insurance. Decide whether a lower price, a different loan product or simply a different property is the better answer before counting on the appraisal to rescue the deal."
+        ],
+        "source": "https://www.hud.gov/hudclips/handbooks/housing",
+        "sourceLabel": "HUD current handbook and updates"
+      }
+    ]
+  },
+  {
+    "slug": "north-carolina-rental-smoke-carbon-monoxide-alarm-checklist",
+    "title": "Smoke and carbon monoxide alarms: a turnover checklist for North Carolina rentals",
+    "description": "Document which alarms a long-term rental needs, who checks them at move-in and how you handle a written repair report.",
+    "category": "Ownership",
+    "tags": [
+      "rental property",
+      "smoke alarms",
+      "carbon monoxide",
+      "North Carolina"
+    ],
+    "checklist": [
+      "Map every unit’s alarm coverage, model, power source and test date.",
+      "Confirm the local code and manufacturer instructions before buying or replacing devices.",
+      "Log an actual move-in test and communicate emergency versus maintenance reporting.",
+      "Time-stamp written notices and keep proof of repair and retest."
+    ],
+    "caveat": "This is an operations checklist for ordinary long-term rentals, not a code inspection or legal advice. Vacation rentals and some buildings may be subject to different or additional requirements.",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "sections": [
+      {
+        "title": "Inventory what you actually have",
+        "paragraphs": [
+          "Create a simple sheet for each unit: floor, room, alarm type, model, power source, installation or replacement date and most recent test. Mark whether the unit has an attached garage, a fuel-burning appliance or fireplace. Take photos of model labels and keep the install instructions with the record. A test result and an inventory tell you more than a turnover note that says alarms checked.",
+          "State law requires operable smoke alarms and specifies a tamper-resistant 10-year lithium battery model for new or replacement smoke alarms in covered rentals, with exceptions for units equipped with a hardwired alarm with battery backup or a qualifying combination alarm. Verify the exception and applicable code before you replace any hardwired or interconnected equipment."
+        ],
+        "source": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-42.html",
+        "sourceLabel": "North Carolina General Statutes § 42-42(a)(5), (5a) and (7)"
+      },
+      {
+        "title": "Check the carbon monoxide triggers separately",
+        "paragraphs": [
+          "For the carbon monoxide requirement in this statute, look for a fossil-fuel-burning heater, appliance or fireplace, or an attached garage. For a covered unit, the statute calls for at least one qualifying operable carbon monoxide alarm on each level. A combination alarm needs the appropriate listings and distinct sounds for smoke and carbon monoxide.",
+          "Do not assume that a single alarm near the main entrance covers a two-level unit. Review manufacturer instructions and applicable codes. The U.S. Fire Administration advises placement outside separate sleeping areas and on every level. If placement, wiring or coverage is unclear, have the applicable local official or qualified professional confirm before move-in."
+        ],
+        "source": "https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/",
+        "sourceLabel": "U.S. Fire Administration: carbon monoxide prevention"
+      },
+      {
+        "title": "Make the move-in test a required signoff",
+        "paragraphs": [
+          "The landlord must ensure the required alarms are operable and in good repair at the start of each tenancy. For relevant replaceable-battery models, the landlord normally supplies new batteries at move-in, and the tenant replaces them as needed thereafter, unless otherwise agreed in writing. The rule for a sealed 10-year smoke alarm is different. Check the actual device instead of using one generic battery instruction for every unit.",
+          "Test each device according to its instructions, log the result and give the resident a clear way to report a failed, damaged or missing alarm. Show where the devices are and explain that an actual smoke or carbon monoxide alarm calls for emergency action, not a routine maintenance ticket."
+        ],
+        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-43.html",
+        "sourceLabel": "North Carolina General Statutes § 42-43: tenant obligations"
+      },
+      {
+        "title": "Record the repair and the retest",
+        "paragraphs": [
+          "For smoke or carbon monoxide alarms covered by § 42-42, written notice from the tenant of a needed repair or replacement triggers a 15-day landlord deadline. Treat safety reports promptly rather than viewing that deadline as a waiting period. Log when the report arrived, who responded and when the device was repaired or replaced and tested.",
+          "Keep the old and new model information where it helps establish what changed. If a device is repeatedly reported as sounding, do not diagnose the cause from the office or tell anyone to disable it. Follow the emergency and professional assessment guidance appropriate to the situation."
+        ],
+        "source": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-42.html",
+        "sourceLabel": "North Carolina General Statutes § 42-42: landlord duties"
+      }
+    ]
+  },
+  {
+    "slug": "adjustable-rate-mortgage-first-reset-north-carolina",
+    "title": "Before taking an adjustable-rate mortgage, price the first reset",
+    "description": "Use the index, margin and rate caps to compare the starting payment with the budget you would need if you keep the loan.",
+    "category": "Financing",
+    "tags": [
+      "adjustable-rate mortgage",
+      "mortgage planning",
+      "rate caps",
+      "North Carolina"
+    ],
+    "checklist": [
+      "Record the first adjustment date, interval, index, margin and floor.",
+      "Get the initial, subsequent and lifetime caps in writing.",
+      "Compare the first-reset and maximum payment against your full budget.",
+      "Check a longer holding period that includes no sale and no refinance."
+    ],
+    "caveat": "Hypothetical rates are used to explain the calculation, not to quote available terms or forecast rates. Your loan documents control the actual adjustment and payment.",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "sections": [
+      {
+        "title": "Put the first adjustment on the calendar",
+        "paragraphs": [
+          "An adjustable-rate mortgage (ARM) can look attractive if you compare only the payment due at closing. To compare it with a fixed-rate offer, start with the date of the first possible rate change, then write down how often it can adjust after that. Ask the lender to identify those terms in the documents for the specific product rather than relying on a label.",
+          "Use equivalent loan amounts and loan terms for your comparison. Keep principal and interest separate from taxes, insurance and other escrow items. Even if the mortgage rate is fixed, those other costs may change."
+        ],
+        "source": "https://www.consumerfinance.gov/ask-cfpb/slug-en-100/",
+        "sourceLabel": "Consumer Financial Protection Bureau: fixed and adjustable-rate mortgages"
+      },
+      {
+        "title": "Work through a reset with hypothetical rates",
+        "paragraphs": [
+          "After the introductory period, the new rate is generally based on a published index plus the lender’s margin, subject to your loan’s caps, floor and other note terms. Ask which index is used, how the observation date is set and what rounding the lender applies.",
+          "Suppose the starting rate is 5.50%, the margin is 2.75 points and the index at the first reset is 5.25%. The sum is 8.00%. If the first upward adjustment cap is 2 percentage points, the illustrative first reset is no higher than 7.50%. If the next upward cap is one point and the index plus margin is still 8.00% at the next reset, the rate could move to 8.00%, subject to the remaining loan terms. The first cap does not permanently cap the loan at 7.50%."
+        ],
+        "source": "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/",
+        "sourceLabel": "Consumer Financial Protection Bureau: index and margin"
+      },
+      {
+        "title": "Compare three real budget lines",
+        "paragraphs": [
+          "Ask for the starting principal-and-interest payment, a first-reset scenario using the loan’s first cap, and the highest possible principal-and-interest payment and when it can first occur. Compare the written numbers against the Projected Payments table in the Loan Estimate; ask the lender to reconcile any differences. A payment at a later reset is calculated using the loan terms, outstanding balance and remaining repayment period, not just the original balance at a higher rate.",
+          "Next, build a household number: add your current tax and insurance assumptions, dues if applicable and a maintenance reserve. Run a separate increase in escrow costs rather than attributing the whole increase to the ARM."
+        ],
+        "source": "https://www.consumerfinance.gov/rules-policy/regulations/1026/37/",
+        "sourceLabel": "Consumer Financial Protection Bureau: Loan Estimate and projected payments"
+      },
+      {
+        "title": "Model what happens if you stay",
+        "paragraphs": [
+          "A plan to sell or refinance before the reset is an exit strategy, not a cap on your payment. Put it in one scenario and model a second where you keep the loan for several years longer. Consider how a drop in home value, higher closing costs or changed income could affect your options.",
+          "If the longer scenario drains your emergency cushion, ask for a lower purchase price or compare a fixed-rate alternative before you pick the loan. For a North Carolina home search, carry the payment you could live with through closing and beyond, not just the payment that qualifies today."
+        ],
+        "source": "https://www.consumerfinance.gov/ask-cfpb/what-are-rate-caps-with-an-adjustable-rate-mortgage-arm-and-how-do-they-work-en-1951/",
+        "sourceLabel": "Consumer Financial Protection Bureau: initial, subsequent and lifetime caps"
+      }
+    ]
   }
 ]
