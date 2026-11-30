@@ -290,5 +290,17 @@ export const blogImages: Record<string,BlogImage> = {
   "adjustable-rate-mortgage-first-reset-north-carolina": {
     "src": "/blog/adjustable-rate-mortgage-first-reset-north-carolina.svg",
     "alt": "Conceptual stepped rate path beside rows for the starting rate, first adjustment and lifetime cap."
+  },
+  "va-loan-seller-concessions-four-percent-north-carolina": {
+    "src": "/blog/va-loan-seller-concessions-four-percent-north-carolina.svg",
+    "alt": "Conceptual VA loan worksheet separating ordinary costs, counted concessions and the property value used for the cap."
+  },
+  "north-carolina-rental-late-fee-calendar-ledger": {
+    "src": "/blog/north-carolina-rental-late-fee-calendar-ledger.svg",
+    "alt": "Conceptual rental ledger with rows for counting calendar days, checking the cap and keeping rent separate."
+  },
+  "comparable-sale-contract-date-appraisal-time-adjustments-north-carolina": {
+    "src": "/blog/comparable-sale-contract-date-appraisal-time-adjustments-north-carolina.svg",
+    "alt": "Conceptual appraisal timeline showing distinct contract, closing and appraisal effective dates."
   }
 }

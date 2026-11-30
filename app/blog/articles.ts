@@ -4495,5 +4495,155 @@ export const articles:Article[] = [
         "sourceLabel": "Consumer Financial Protection Bureau: initial, subsequent and lifetime caps"
       }
     ]
+  },
+  {
+    "slug": "va-loan-seller-concessions-four-percent-north-carolina",
+    "title": "VA loan seller concessions: what goes into the 4% calculation?",
+    "description": "Sort standard closing costs from counted concessions before negotiating a VA-backed offer in North Carolina.",
+    "category": "Financing",
+    "tags": [
+      "VA loan",
+      "seller concessions",
+      "closing costs",
+      "North Carolina"
+    ],
+    "date": "2026-11-30",
+    "readTime": "2 min read",
+    "checklist": [
+      "Ask the lender to classify each contribution in writing.",
+      "Calculate the limit using the VA-established reasonable value.",
+      "Compare the credit with a lower-price offer using written payment and closing estimates.",
+      "Confirm the final credit and cash to close before settlement."
+    ],
+    "caveat": "This is general education for VA-backed purchase loans. Examples are hypothetical. Verify the property value, credit treatment and loan approval with your lender, and contract terms with your North Carolina closing attorney.",
+    "sections": [
+      {
+        "title": "Put each requested dollar in the right column",
+        "paragraphs": [
+          "If you want a seller to pay some costs on a North Carolina purchase with a Department of Veterans Affairs (VA) loan, list what the credit will pay for before negotiating the total. The VA handbook excludes ordinary buyer closing costs and discount points customary for the market from the seller-concession cap. It counts items such as a seller-paid VA funding fee, a seller-funded temporary rate buydown or extra points for a permanent buydown.",
+          "The lender should classify each line item. For example, the lender may treat seller-paid recording fees differently from seller-paid prepaid taxes or insurance. The fact that both amounts appear on the same closing statement does not put them in the same bucket."
+        ],
+        "source": "https://benefits.va.gov/WARMS/docs/admin26/m26-07/m26-7-chapter8-borrower-fees-and-charges-and-the-va-funding-fee.pdf",
+        "sourceLabel": "VA Lenders Handbook, Chapter 8, Topic 5"
+      },
+      {
+        "title": "Use the value established for the loan",
+        "paragraphs": [
+          "The cap applies to counted concessions and equals 4% of the established reasonable value of the property. On a hypothetical offer of $315,000 with a VA-established value of $300,000, that is $12,000, not $12,600. Suppose the proposed seller contribution is $6,000 in ordinary closing costs, $4,000 for a funding fee and $5,000 for a qualifying temporary buydown. If the lender agrees with the classifications, $9,000 counts against the $12,000 cap, even though the proposed contribution is $15,000 overall.",
+          "That example does not resolve the separate $15,000 difference between price and value, and it does not establish borrower eligibility, allowable charges or a right to unused credit. Ask for a revised cash-to-close estimate if the value comes in lower than the price."
+        ],
+        "source": "https://benefits.va.gov/WARMS/docs/admin26/m26-07/m26-7-chapter8-borrower-fees-and-charges-and-the-va-funding-fee.pdf",
+        "sourceLabel": "VA Lenders Handbook: reasonable value and allowable concessions"
+      },
+      {
+        "title": "Compare a price change with the credit",
+        "paragraphs": [
+          "Ask your lender to show one scenario with the seller credit and another with a price reduction, holding other assumptions steady where possible. Compare cash at closing and the regular monthly payment. If a temporary buydown is on the table, also compare what you will actually pay once it ends. A contribution that helps in year one can be a poor trade if the regular payment stretches your household budget.",
+          "Before signing an offer or amendment, have the lender and closing attorney confirm how the agreed credit is described, where it will appear at settlement and what happens to any part that can’t be used."
+        ],
+        "source": "https://www.benefits.va.gov/homeloans/temporary-buydown.asp",
+        "sourceLabel": "VA guidance on temporary buydowns"
+      }
+    ]
+  },
+  {
+    "slug": "north-carolina-rental-late-fee-calendar-ledger",
+    "title": "North Carolina rent late fees: check the calendar, lease and ledger",
+    "description": "Use a dated example to understand when a residential late fee can apply and how to keep it separate from rent.",
+    "category": "Investing",
+    "tags": [
+      "rentals",
+      "late fees",
+      "tenant ledger",
+      "North Carolina"
+    ],
+    "date": "2026-11-30",
+    "readTime": "2 min read",
+    "checklist": [
+      "Find the lease clause and identify the due date and rent frequency.",
+      "Confirm the payment record and count calendar days from the next day.",
+      "Apply the correct statutory ceiling, subsidy rule and lease amount.",
+      "Keep rent and fee entries separate; review any disputed balance with counsel."
+    ],
+    "caveat": "General North Carolina residential rental information, not legal advice. Confirm the applicable lease, subsidy rules and statute with a North Carolina attorney before collecting a disputed fee or pursuing a remedy.",
+    "sections": [
+      {
+        "title": "Start counting the day after rent is due",
+        "paragraphs": [
+          "For a North Carolina residential lease that fixes when rent is due, the parties can agree to a lawful late fee, but the charge can’t apply until the rent is at least five calendar days late. If rent is due on the first, count the second as day one. The sixth is day five. Check the actual agreement and the payment record before using that example; the lease may provide more time or a smaller fee.",
+          "Check how the payment was received and recorded. If the tenant’s receipt and the portal show different dates, reconcile the records before assessing a charge. Save the lease clause, the due date, the receipt and the ledger entry."
+        ],
+        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-46.html",
+        "sourceLabel": "North Carolina General Statutes § 42-46(a)"
+      },
+      {
+        "title": "Calculate a ceiling, not an automatic charge",
+        "paragraphs": [
+          "For monthly rent the statutory maximum is the greater of $15 or 5% of the monthly rent. On $1,200 a month, that ceiling is $60; if the lease provides a $35 fee, the $60 ceiling does not increase that agreed amount. At $400 a week, the separate weekly rule compares $4 with 5% of weekly rent, so the statutory ceiling is $20.",
+          "If rent is subsidized by a government source covered by the statute, the calculation uses the tenant’s share rather than the full contract rent. Do not assume the late charge in software is right for every lease, rent frequency or subsidy."
+        ],
+        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-46.html",
+        "sourceLabel": "North Carolina General Statutes § 42-46(a) and (h)(5)"
+      },
+      {
+        "title": "Keep the old charge from creating a new default",
+        "paragraphs": [
+          "The statute allows one late fee per late rent payment. It also prohibits taking that fee out of a later rent payment in a way that makes the later rent payment fall into default. For example, with a properly assessed $35 charge from last month and $1,200 timely rent paid this month, do not apply $35 to the old fee and show this month’s rent $35 short. Show rent and fees on separate lines so the record reflects what happened.",
+          "Audit automated rules for daily repeat charges or payment allocation to old fees first. If there is a dispute, send an itemized correction or explanation after reviewing the records. Litigation-related costs have their own rules and are outside this checklist."
+        ],
+        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-46.html",
+        "sourceLabel": "North Carolina General Statutes § 42-46(b), (e)–(i)"
+      }
+    ]
+  },
+  {
+    "slug": "comparable-sale-contract-date-appraisal-time-adjustments-north-carolina",
+    "title": "Why a recent closing can still be an old comparable sale",
+    "description": "Compare contract dates with closing dates to see which sales reflect the market you are pricing in today.",
+    "category": "Selling",
+    "tags": [
+      "comparable sales",
+      "appraisal",
+      "valuation",
+      "market conditions"
+    ],
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "checklist": [
+      "Record the contract date and closing date separately.",
+      "Identify the effective date or pricing date you are comparing against.",
+      "Ask for evidence from the relevant property segment and time period.",
+      "Recheck whether the price range changes if a sale with uncertain timing is left out."
+    ],
+    "caveat": "The examples are hypothetical, not local market data. Fannie Mae guidance applies to appraisals under its Selling Guide. A broker’s pricing analysis is not an appraisal.",
+    "sections": [
+      {
+        "title": "Record two dates for every sale you use",
+        "paragraphs": [
+          "When you review a North Carolina home’s comparable sales, ask when the price was agreed as well as when the deed changed hands. A house that closed October 30 might have gone under contract August 15. A house that closed October 10 might have gone under contract September 20. The first closing is newer, but the second agreement was made more recently. Verify the dates rather than guessing from a listing’s status history.",
+          "For appraisals under its Selling Guide, Fannie Mae tells appraisers to assess market changes from the comparable’s contract date to the effective date of the appraisal. That analysis determines whether a time adjustment is warranted. A short closing-date lookback is useful for finding candidates, but it doesn’t replace this review."
+        ],
+        "source": "https://selling-guide.fanniemae.com/sel/b4-1.3-09/adjustments-comparable-sales",
+        "sourceLabel": "Fannie Mae Selling Guide: market conditions and comparable-sale dates"
+      },
+      {
+        "title": "Match the evidence to the period and the property",
+        "paragraphs": [
+          "Imagine pricing a renovated ranch in late November. A broad report may show prices rising over a year, while the specific group of comparable ranches was flat between September and November. Turning the annual figure into a monthly markup could inflate a September contract price. A stable or falling period can sit inside a rising year.",
+          "Ask what data supports the conclusion: similar sales and contracts, paired sales, a relevant price index or a transparent analysis. If you widened the search because few homes traded locally, explain why buyers would compare that other area or home type. Write down the missing data instead of treating thin evidence as a precise percentage."
+        ],
+        "source": "https://selling-guide.fanniemae.com/sel/b4-1.3-09/adjustments-comparable-sales",
+        "sourceLabel": "Fannie Mae Selling Guide: support for time adjustments or no adjustment"
+      },
+      {
+        "title": "Turn the timing difference into a pricing decision",
+        "paragraphs": [
+          "List each sale with the contract date, settlement date, condition, price and known concessions. Next to each, write which market period it reflects and why it deserves more or less weight. Consider timing separately from renovations and financing terms. If you cannot verify a contract date, flag it clearly and compare the result with and without that sale.",
+          "For a listing decision, ask your broker for a current range and which evidence would change that range. If you are reading an appraisal, ask the lender for the appraiser’s explanation of a material time adjustment or why none was warranted. The goal is to understand the evidence, not to demand an adjustment that gets you to a preferred number."
+        ],
+        "source": "https://selling-guide.fanniemae.com/sel/b4-1.3-09/adjustments-comparable-sales",
+        "sourceLabel": "Fannie Mae Selling Guide: appraisal commentary and reconciliation"
+      }
+    ]
   }
 ]

@@ -44,3 +44,9 @@ Original conceptual SVG illustrations using original text and simple shapes, wit
 - fha-triplex-fourplex-self-sufficiency-north-carolina.svg
 - north-carolina-rental-smoke-carbon-monoxide-alarm-checklist.svg
 - adjustable-rate-mortgage-first-reset-north-carolina.svg
+
+### November 30, 2026
+Original conceptual editorial vector illustrations using original text and geometric shapes. No third-party assets or depictions of actual listings.
+- va-loan-seller-concessions-four-percent-north-carolina.svg
+- north-carolina-rental-late-fee-calendar-ledger.svg
+- comparable-sale-contract-date-appraisal-time-adjustments-north-carolina.svg
