@@ -343,5 +343,47 @@ export const posts: Post[] = [{slug:'home-value-estimate-appraisal-inspection',t
       "date": "2026-11-30",
       "readTime": "3 min read"
     }
-  ]
+  ],
+  {
+    "slug": "north-carolina-smart-home-device-handoff-closing",
+    "title": "Selling a North Carolina smart home: hand off the devices without sharing your accounts",
+    "description": "A device-by-device plan to document what stays, release old accounts and test buyer access without sharing credentials.",
+    "category": "Buying & Selling",
+    "date": "2026-12-01",
+    "readTime": "2 min read",
+    "tags": [
+      "smart home",
+      "closing",
+      "fixtures",
+      "North Carolina"
+    ]
+  },
+  {
+    "slug": "north-carolina-property-tax-proration-settlement",
+    "title": "North Carolina property tax proration: read the dates before approving the closing numbers",
+    "description": "Separate the tax bill from the buyer–seller credit and verify which date the closing attorney used.",
+    "category": "Buying & Selling",
+    "date": "2026-12-01",
+    "readTime": "2 min read",
+    "tags": [
+      "property taxes",
+      "settlement",
+      "closing statement",
+      "North Carolina"
+    ]
+  },
+  {
+    "slug": "north-carolina-built-upon-area-patio-driveway-addition",
+    "title": "Before adding a patio or driveway in North Carolina, check the lot’s built-upon area",
+    "description": "Find the applicable lot limit, measure what already counts and test whether a planned addition fits before you buy or build.",
+    "category": "Local Planning",
+    "date": "2026-12-01",
+    "readTime": "2 min read",
+    "tags": [
+      "stormwater",
+      "built-upon area",
+      "renovation",
+      "North Carolina"
+    ]
+  }
 ]

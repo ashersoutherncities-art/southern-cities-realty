@@ -4645,5 +4645,160 @@ export const articles:Article[] = [
         "sourceLabel": "Fannie Mae Selling Guide: appraisal commentary and reconciliation"
       }
     ]
+  },
+  {
+    "slug": "north-carolina-smart-home-device-handoff-closing",
+    "title": "Selling a North Carolina smart home: hand off the devices without sharing your accounts",
+    "description": "A device-by-device plan to document what stays, release old accounts and test buyer access without sharing credentials.",
+    "category": "Buying & Selling",
+    "tags": [
+      "smart home",
+      "closing",
+      "fixtures",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Agree on what stays while you can still document it",
+        "paragraphs": [
+          "A doorbell can work when you press it and still be registered to the seller’s account. When either side expects a connected doorbell, lock, thermostat, garage opener or security system to stay, write down the device, its location and model, any dedicated remotes or hubs, and whether the equipment is owned or leased. Confirm inclusions and exclusions in the signed agreement, especially if a monitoring subscription or a leased device is involved.",
+          "Check the specific contract and amendments. For example, the North Carolina REALTORS® Form 2-T language addresses unpairing conveying devices from personal equipment, deleting personal data and restoring factory defaults before closing unless the parties agree otherwise. Make the inventory before anyone starts removing hardware."
+        ],
+        "source": "https://www.ncrealtors.org/wp-content/uploads/markedup0723-2-T.pdf",
+        "sourceLabel": "NC REALTORS®: published sample language on fixtures and devices"
+      },
+      {
+        "title": "Plan the release separately from the reset",
+        "paragraphs": [
+          "For each device, give the current account holder one job: find the manufacturer’s instructions for that model and confirm what releases ownership. A factory reset may clear the hardware without clearing the account. Ring, for example, says removing the device in its app releases ownership; deleting the app, uninstalling the device or canceling the subscription does not.",
+          "Keep any physical key, keypad backup or garage remote available while the account transfer is being arranged. Coordinate timing with the contract, possession and normal operation of the property. For a professionally monitored alarm, involve the provider rather than improvising a reset that could interrupt service."
+        ],
+        "source": "https://ring.com/support/articles/k8jn9/transfer?hasLangChanged=true",
+        "sourceLabel": "Ring Support: transferring device ownership"
+      },
+      {
+        "title": "Test what the buyer will actually use",
+        "paragraphs": [
+          "At the agreed handoff, test the ordinary function first: does the doorbell ring, the garage remote work and the thermostat respond locally? Then confirm that the buyer can enroll each relevant device with their own account and set their own codes. If the internet is not active yet, document which tests still need to happen and who will handle them.",
+          "A simple handoff sheet can list model, included accessories, account release status, operating test and next owner without recording anybody’s password, PIN or camera history. Raise unresolved ownership or access with your broker and closing attorney before relying on an informal promise."
+        ]
+      }
+    ],
+    "checklist": [
+      "Record what conveys and which devices are leased.",
+      "Identify a current account holder and a release procedure for each model.",
+      "Keep physical keys and remotes ready for handoff.",
+      "Confirm the seller’s account is detached and the buyer can enroll their own.",
+      "Document unresolved access without sharing credentials."
+    ],
+    "caveat": "General educational guidance. Use the actual signed contract, instructions for the specific device and advice from your closing attorney or service provider.",
+    "date": "2026-12-01",
+    "readTime": "2 min read"
+  },
+  {
+    "slug": "north-carolina-property-tax-proration-settlement",
+    "title": "North Carolina property tax proration: read the dates before approving the closing numbers",
+    "description": "Separate the tax bill from the buyer–seller credit and verify which date the closing attorney used.",
+    "category": "Buying & Selling",
+    "tags": [
+      "property taxes",
+      "settlement",
+      "closing statement",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Start with the rule and the signed agreement",
+        "paragraphs": [
+          "North Carolina’s default is to prorate real property taxes between buyer and seller on a calendar-year basis unless their contract says otherwise. Ask the closing attorney how your agreement applies, then note the annual amount, the period it covers and the date used for the split. A county billing date by itself does not tell you how much belongs on each side of the closing statement."
+        ],
+        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_39/GS_39-60.html",
+        "sourceLabel": "North Carolina General Assembly: property tax proration"
+      },
+      {
+        "title": "Check whether settlement shifted or only recording shifted",
+        "paragraphs": [
+          "Settlement and recording can happen on different days. In one published example, NC REALTORS® explains that the standard Form 2-T allocates taxes through settlement unless the parties agree otherwise. If the documents and funds reached the attorney as required and only recording is delayed, the proration date may stay the same. If the settlement itself moves, ask whether the statement should be recalculated. Use the signed contract, not a date copied from a calendar invitation."
+        ],
+        "source": "https://www.ncrealtors.org/question/are-the-prorations-of-taxes-and-rents-affected-by-a-delay-in-closing/",
+        "sourceLabel": "NC REALTORS®: prorations and delayed recording"
+      },
+      {
+        "title": "Follow the money in both columns",
+        "paragraphs": [
+          "Check the parcel number, tax year and paid status. Ask which party will pay any open bill and which party received a credit. If the full bill was already paid by the seller, the buyer’s share may appear as a reimbursement to the seller. If it remains unpaid and the buyer will be responsible for it, the seller’s share may appear as a credit to the buyer. Have the attorney explain any separate payment to the tax office or any escrow deposit for future taxes.",
+          "As a math check only, a hypothetical $3,650 bill over 365 days is $10 a day. If the agreed split assigns 200 days to the seller and 165 to the buyer, their shares would be $2,000 and $1,650. The actual closing statement depends on the bill and contract, including who gets the day of settlement and how the preparer handles rounding."
+        ]
+      },
+      {
+        "title": "Ask what happens if the current bill is not available",
+        "paragraphs": [
+          "Ask what amount was used, where it came from and whether the documents provide for a later correction when the actual bill arrives. Don’t assume an adjustment is automatic. Save the preliminary and final statements along with any written agreement about a later adjustment. If the property changed recently, for example after new construction or a parcel split, ask the attorney and tax office to verify that the bill matches the property being conveyed."
+        ],
+        "source": "https://www.ncrealtors.org/legal-talk-the-rundown-on-real-estate-property-taxes/",
+        "sourceLabel": "NC REALTORS®: real estate property taxes and estimated prorations"
+      }
+    ],
+    "checklist": [
+      "Match the bill to the parcel and year.",
+      "Confirm the contract’s proration date.",
+      "Identify the payer if the bill is still open.",
+      "Reconcile the buyer and seller entries against one another.",
+      "Ask whether a later adjustment is agreed in writing."
+    ],
+    "caveat": "Educational guidance, not legal or tax advice. Ask the closing attorney and relevant tax office about your agreement, parcel and bill.",
+    "date": "2026-12-01",
+    "readTime": "2 min read"
+  },
+  {
+    "slug": "north-carolina-built-upon-area-patio-driveway-addition",
+    "title": "Before adding a patio or driveway in North Carolina, check the lot’s built-upon area",
+    "description": "Find the applicable lot limit, measure what already counts and test whether a planned addition fits before you buy or build.",
+    "category": "Local Planning",
+    "tags": [
+      "stormwater",
+      "built-upon area",
+      "renovation",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Check the finished project, not just the size of the yard",
+        "paragraphs": [
+          "A wide backyard may look like it has room for a patio, yet a stormwater approval or recorded restriction can limit the amount of built-upon area on the lot. Roofs and paved areas are good places to start when making an inventory. Verify the applicable definition with the jurisdiction; a product advertised as permeable does not settle how the proposed assembly will be treated.",
+          "Identify the authority that reviews the property and check the recorded plat, permit and amendments, and private covenants. Johnston County’s homeowner guide gives a local example of where restrictions appear and how public approvals and association approval can be separate. Follow the procedure for the parcel you are evaluating rather than assuming that county’s process applies statewide."
+        ],
+        "source": "https://www.johnstonnc.gov/utilities/content.cfm?pageid=379",
+        "sourceLabel": "Johnston County Public Utilities: homeowner stormwater and lot drainage guide"
+      },
+      {
+        "title": "Build a before-and-after area schedule",
+        "paragraphs": [
+          "Use a current survey or a qualified measurement to reconcile the as-built roof footprint, driveway, walkways and previous additions with approved plans. Record the square feet that already count, proposed removals, and proposed additions. Ask how each element is treated, particularly where surfaces overlap or an assembly uses a material that might be excluded under state law.",
+          "For a hypothetical lot with a 3,000-square-foot allowance and 2,780 square feet already counted, there are 220 square feet left on paper. A fully counted 300-square-foot patio would put the design 80 square feet over before any verified removals or changes. That tells you what to investigate; it is not an approval."
+        ],
+        "source": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-214.7.html",
+        "sourceLabel": "North Carolina General Assembly: stormwater and built-upon area provisions"
+      },
+      {
+        "title": "Price the alternatives before committing",
+        "paragraphs": [
+          "If the plan is over the limit, compare a smaller design, removing a surface that the authority agrees can be removed from the calculation, or a documented approval path. Ask which agency or permit holder can confirm an allocation change, when professional plans are needed and who would maintain any stormwater device. Do not assume another lot’s unused allowance is transferable.",
+          "If the addition is a condition of buying the property, ask for written confirmation of the relevant limits and likely review steps before the applicable due diligence deadline. Put surveying, design, review, construction and any ongoing maintenance on separate lines in your budget. If that work changes the project economics, decide before treating the addition as a sure thing."
+        ],
+        "source": "https://www.deq.nc.gov/energy-mineral-and-land-resources/stormwater/bmp-manual/e-2-single-family-homes-bua-limits/download",
+        "sourceLabel": "NC Department of Environmental Quality: single-family lot allocations"
+      }
+    ],
+    "checklist": [
+      "Find the recorded plat, applicable permit and private covenants.",
+      "Get a current area measurement and reconcile it with the records.",
+      "List additions and removals separately.",
+      "Confirm the calculation and approval path for this parcel.",
+      "Budget approval and ongoing maintenance before committing."
+    ],
+    "caveat": "General planning guidance. The governing program, recorded restrictions and proposed design determine the property-specific result; verify with the applicable reviewer and qualified professionals.",
+    "date": "2026-12-01",
+    "readTime": "2 min read"
   }
 ]

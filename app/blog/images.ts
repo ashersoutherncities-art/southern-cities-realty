@@ -302,5 +302,8 @@ export const blogImages: Record<string,BlogImage> = {
   "comparable-sale-contract-date-appraisal-time-adjustments-north-carolina": {
     "src": "/blog/comparable-sale-contract-date-appraisal-time-adjustments-north-carolina.svg",
     "alt": "Conceptual appraisal timeline showing distinct contract, closing and appraisal effective dates."
-  }
+  },
+  "north-carolina-smart-home-device-handoff-closing": {"src": "/blog/north-carolina-smart-home-device-handoff-closing.svg", "alt": "Illustrated keypad and three steps for transferring smart-home devices."},
+  "north-carolina-property-tax-proration-settlement": {"src": "/blog/north-carolina-property-tax-proration-settlement.svg", "alt": "Illustrated calendar and steps for checking a property tax proration."},
+  "north-carolina-built-upon-area-patio-driveway-addition": {"src": "/blog/north-carolina-built-upon-area-patio-driveway-addition.svg", "alt": "Conceptual lot diagram with a home, driveway and planned addition beside a stormwater checklist."}
 }

@@ -50,3 +50,9 @@ Original conceptual editorial vector illustrations using original text and geome
 - va-loan-seller-concessions-four-percent-north-carolina.svg
 - north-carolina-rental-late-fee-calendar-ledger.svg
 - comparable-sale-contract-date-appraisal-time-adjustments-north-carolina.svg
+
+### December 1, 2026
+Original conceptual vector illustrations from geometric shapes and text. No stock or third-party assets; these do not depict actual properties or client records.
+- north-carolina-smart-home-device-handoff-closing.svg
+- north-carolina-property-tax-proration-settlement.svg
+- north-carolina-built-upon-area-patio-driveway-addition.svg
