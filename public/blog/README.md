@@ -56,3 +56,9 @@ Original conceptual vector illustrations from geometric shapes and text. No stoc
 - north-carolina-smart-home-device-handoff-closing.svg
 - north-carolina-property-tax-proration-settlement.svg
 - north-carolina-built-upon-area-patio-driveway-addition.svg
+
+### December 2, 2026
+Original conceptual editorial vectors drawn with geometric shapes and text. No third-party assets or depictions of real properties.
+- north-carolina-adu-rental-income-mortgage-qualifying.svg
+- north-carolina-brownfields-recorded-notice-buyer-checklist.svg
+- north-carolina-deed-excise-tax-check-settlement.svg

@@ -4800,5 +4800,146 @@ export const articles:Article[] = [
     "caveat": "General planning guidance. The governing program, recorded restrictions and proposed design determine the property-specific result; verify with the applicable reviewer and qualified professionals.",
     "date": "2026-12-01",
     "readTime": "2 min read"
+  },
+  {
+    "slug": "north-carolina-adu-rental-income-mortgage-qualifying",
+    "title": "Buying a home with a backyard apartment? Ask what rent your lender can count",
+    "description": "Check the unit, loan program and qualifying income before bidding on a North Carolina home with an accessory dwelling unit.",
+    "category": "Financing",
+    "date": "2026-12-02",
+    "readTime": "2 min read",
+    "tags": [
+      "accessory dwelling unit",
+      "mortgage qualification",
+      "rental income",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Verify that the listing and the lender mean the same thing",
+        "paragraphs": [
+          "A listing may call a garage apartment an income suite. Before you bid, ask your lender what kind of property it will underwrite. Fannie Mae describes an accessory dwelling unit (ADU) as an independent living area with living, sleeping, cooking and bathroom facilities on the same parcel as the primary one-unit dwelling.",
+          "Ask the seller for the permits and final approvals they have, then check with the local jurisdiction what use is authorized. Give the lender that information and ask how the appraiser will classify the property. A detached apartment, a room rental and a duplex can lead to different underwriting."
+        ],
+        "source": "https://guide-selling.fanniemae.com/sel/b2-3-04/special-property-eligibility-considerations",
+        "sourceLabel": "Fannie Mae: special property eligibility"
+      },
+      {
+        "title": "Get the qualifying figure in writing",
+        "paragraphs": [
+          "For a qualifying Fannie Mae purchase, the rental-income rule applies to one existing accessory unit on a one-unit primary residence. The amount used from that unit cannot exceed 30% of total qualifying income. This is a cap on how much of the overall qualifying income can come from the unit; it is not a rule to multiply the advertised rent by 30%. Ask the lender which documentation, appraisal and lease evidence it needs before assigning any amount."
+        ],
+        "source": "https://guide-selling.fanniemae.com/sel/b3-3.8-02/rental-income-subject-property",
+        "sourceLabel": "Fannie Mae: rental income from the property being financed"
+      },
+      {
+        "title": "Price the deal twice",
+        "paragraphs": [
+          "Put the lender’s qualifying income on one worksheet and your household cash flow on another. For example, a $1,200 advertised rent is neither a promise of $1,200 in qualifying income nor a promise of $1,200 in spendable cash. Budget utilities you will pay, turnover and repairs separately. Run a no-rent period so you know what happens if you cannot lease it right away.",
+          "If the lender cannot establish eligibility or the budget fails without immediate rent, reconsider the price or look at a different property before committing more cash."
+        ]
+      }
+    ],
+    "checklist": [
+      "Confirm local records and intended rental use.",
+      "Ask the lender to confirm the unit type, loan program and qualifying amount.",
+      "Price vacancy, repairs and utilities outside the mortgage worksheet.",
+      "Set a bid limit before relying on rent."
+    ],
+    "caveat": "Educational guidance, not a credit decision, rental opinion or legal advice. Verify program rules, local approvals and property records with your lender and relevant professionals."
+  },
+  {
+    "slug": "north-carolina-brownfields-recorded-notice-buyer-checklist",
+    "title": "Buying a North Carolina brownfields site? Match your plans to the recorded notice",
+    "description": "Review the parcel, permitted use and future excavation costs before pricing a site with an existing brownfields agreement.",
+    "category": "Local Planning",
+    "date": "2026-12-02",
+    "readTime": "2 min read",
+    "tags": [
+      "brownfields",
+      "land acquisition",
+      "environmental diligence",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Start with the recorded property, not the listing",
+        "paragraphs": [
+          "Ask for the book and page of the Notice of Brownfields Property and get its attachments. Match the legal description and survey plat to the land you intend to buy, including any part intended for parking, utilities or later construction. A redevelopment announcement about a larger tract is not enough to establish what applies to your parcel.",
+          "The North Carolina Department of Environmental Quality explains that the recorded notice carries both protections and land-use restrictions to future owners. Review the actual notice with counsel rather than assuming the protections or requirements are the same on every site."
+        ],
+        "source": "https://www.deq.nc.gov/about/divisions/waste-management/brownfields-redevelopment-section/brownfields-property-management-branch",
+        "sourceLabel": "NC Department of Environmental Quality: brownfields property management"
+      },
+      {
+        "title": "Put the site plan next to the restrictions",
+        "paragraphs": [
+          "Make a plan showing the use you want, building footprint, parking, utility trenches and any later phase. Ask your environmental consultant to identify which activities the recorded restrictions affect. For example, a plan to reuse an existing shell may involve less disturbance than extending it, but a utility trench or a slab cut still deserves review.",
+          "Ask whether your work requires an Environmental Management Plan, notice, testing, soil handling or changes to the design. Do this before asking a contractor to turn a basic civil scope into a fixed price."
+        ],
+        "source": "https://www.deq.nc.gov/about/divisions/waste-management/brownfields-redevelopment-section/brownfields-property-management-branch",
+        "sourceLabel": "NC Department of Environmental Quality: environmental management plans"
+      },
+      {
+        "title": "Budget the handoff and the first year",
+        "paragraphs": [
+          "Ask for the latest annual land-use restriction update and the reports that support it. Assign someone to handle the next filing and check the deed language with the closing attorney. Carry separate amounts for investigation, construction conditions and annual compliance. If a restriction conflicts with the use you need, do not give that use value in your offer until you have a workable path."
+        ]
+      }
+    ],
+    "checklist": [
+      "Obtain the recorded notice, attachments and survey plat.",
+      "Match the legal description to all land included in the deal.",
+      "Review the intended use and ground disturbance with your advisers.",
+      "Carry compliance costs and approval timing in the underwriting."
+    ],
+    "caveat": "Educational guidance, not an environmental assessment or legal opinion. A recorded agreement is site-specific and does not substitute for independent diligence."
+  },
+  {
+    "slug": "north-carolina-deed-excise-tax-check-settlement",
+    "title": "North Carolina deed excise tax: check the amount used before you sign",
+    "description": "Estimate the state deed excise line and know when to ask your closing attorney to reconcile it.",
+    "category": "Selling",
+    "date": "2026-12-02",
+    "readTime": "2 min read",
+    "tags": [
+      "deed excise tax",
+      "seller proceeds",
+      "settlement",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Estimate it from the amount conveyed",
+        "paragraphs": [
+          "North Carolina’s state deed excise tax is $1 for each $500, including any remainder, of the consideration or value of the interest conveyed. For an illustrative taxable transfer with a $302,250 base, divide by $500, round up to 605 and estimate $605. The statute directs the transferor to pay the register of deeds before recording.",
+          "Use the example only as a check. Ask the closing attorney which amount applies when the deal includes personal property, transfers only part of an interest or covers more than one parcel. Do not subtract commissions, mortgage payoff or concessions from the tax base on your own."
+        ],
+        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-228.30.html",
+        "sourceLabel": "North Carolina General Statutes: deed excise rate and payment"
+      },
+      {
+        "title": "Match the tax to the closing statement",
+        "paragraphs": [
+          "Read the deed excise line beside the purchase agreement. Ask the attorney to separate the state tax from the recording fee and any other county-specific charge. If you and the buyer negotiated a credit, ask how the statement shows it without confusing the statutory remittance with who bears the cost under your agreement.",
+          "The state tax has specific exemptions. If the transaction is a gift, a court-related transfer or something other than a conventional sale, ask counsel to check the applicable facts and statute instead of guessing based on the dollar figure written on the deed."
+        ],
+        "source": "https://www3.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-228.29.html",
+        "sourceLabel": "North Carolina General Statutes: exemptions"
+      },
+      {
+        "title": "Keep closing cash and income tax separate",
+        "paragraphs": [
+          "The deed excise line is one closing item. It does not tell you the taxable gain on the sale or the amount you will receive. On your own worksheet, show sale price, loan payoff, negotiated credits, transfer and recording items, and other fees on separate rows. Send questions before settlement and retain the final statement for your tax adviser."
+        ]
+      }
+    ],
+    "checklist": [
+      "Confirm the amount and interest used for the state excise calculation.",
+      "Round up any partial $500 increment in a taxable example.",
+      "Check separate fees and negotiated credits with the closing attorney.",
+      "Keep the final statement for your records."
+    ],
+    "caveat": "Educational guidance, not legal or tax advice. Confirm your deed, exemptions, county charges and final figures with your closing attorney."
   }
 ]

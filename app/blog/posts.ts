@@ -385,5 +385,47 @@ export const posts: Post[] = [{slug:'home-value-estimate-appraisal-inspection',t
       "renovation",
       "North Carolina"
     ]
+  },
+  {
+    "slug": "north-carolina-adu-rental-income-mortgage-qualifying",
+    "title": "Buying a home with a backyard apartment? Ask what rent your lender can count",
+    "description": "Check the unit, loan program and qualifying income before bidding on a North Carolina home with an accessory dwelling unit.",
+    "category": "Financing",
+    "date": "2026-12-02",
+    "readTime": "2 min read",
+    "tags": [
+      "accessory dwelling unit",
+      "mortgage qualification",
+      "rental income",
+      "North Carolina"
+    ]
+  },
+  {
+    "slug": "north-carolina-brownfields-recorded-notice-buyer-checklist",
+    "title": "Buying a North Carolina brownfields site? Match your plans to the recorded notice",
+    "description": "Review the parcel, permitted use and future excavation costs before pricing a site with an existing brownfields agreement.",
+    "category": "Local Planning",
+    "date": "2026-12-02",
+    "readTime": "2 min read",
+    "tags": [
+      "brownfields",
+      "land acquisition",
+      "environmental diligence",
+      "North Carolina"
+    ]
+  },
+  {
+    "slug": "north-carolina-deed-excise-tax-check-settlement",
+    "title": "North Carolina deed excise tax: check the amount used before you sign",
+    "description": "Estimate the state deed excise line and know when to ask your closing attorney to reconcile it.",
+    "category": "Selling",
+    "date": "2026-12-02",
+    "readTime": "2 min read",
+    "tags": [
+      "deed excise tax",
+      "seller proceeds",
+      "settlement",
+      "North Carolina"
+    ]
   }
 ]

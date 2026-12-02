@@ -305,5 +305,8 @@ export const blogImages: Record<string,BlogImage> = {
   },
   "north-carolina-smart-home-device-handoff-closing": {"src": "/blog/north-carolina-smart-home-device-handoff-closing.svg", "alt": "Illustrated keypad and three steps for transferring smart-home devices."},
   "north-carolina-property-tax-proration-settlement": {"src": "/blog/north-carolina-property-tax-proration-settlement.svg", "alt": "Illustrated calendar and steps for checking a property tax proration."},
-  "north-carolina-built-upon-area-patio-driveway-addition": {"src": "/blog/north-carolina-built-upon-area-patio-driveway-addition.svg", "alt": "Conceptual lot diagram with a home, driveway and planned addition beside a stormwater checklist."}
+  "north-carolina-built-upon-area-patio-driveway-addition": {"src": "/blog/north-carolina-built-upon-area-patio-driveway-addition.svg", "alt": "Conceptual lot diagram with a home, driveway and planned addition beside a stormwater checklist."},
+  "north-carolina-adu-rental-income-mortgage-qualifying": {"src": "/blog/north-carolina-adu-rental-income-mortgage-qualifying.svg", "alt": "Illustration of a house and separate small dwelling alongside three checks for rental income."},
+  "north-carolina-brownfields-recorded-notice-buyer-checklist": {"src": "/blog/north-carolina-brownfields-recorded-notice-buyer-checklist.svg", "alt": "Conceptual parcel with a hatched area and utility route next to three brownfields diligence checks."},
+  "north-carolina-deed-excise-tax-check-settlement": {"src": "/blog/north-carolina-deed-excise-tax-check-settlement.svg", "alt": "Illustration of a recorded document and calculator beside steps for checking state deed excise tax."}
 }
