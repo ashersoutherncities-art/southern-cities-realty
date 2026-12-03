@@ -427,5 +427,47 @@ export const posts: Post[] = [{slug:'home-value-estimate-appraisal-inspection',t
       "settlement",
       "North Carolina"
     ]
+  },
+  {
+    "slug": "north-carolina-short-sale-approval-seller-checklist",
+    "title": "Selling a North Carolina home short? Check what the lender actually agreed to",
+    "description": "Use the written approval, the draft settlement statement and your closing calendar to catch gaps before signing.",
+    "category": "Selling",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "tags": [
+      "short sale",
+      "mortgage payoff",
+      "settlement",
+      "North Carolina"
+    ]
+  },
+  {
+    "slug": "mortgage-job-change-before-closing-north-carolina",
+    "title": "Changing jobs before a mortgage closing? Give the lender the dates first",
+    "description": "Ask how a new employer, pay structure or start date could change your mortgage file and closing timeline.",
+    "category": "Financing",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "tags": [
+      "mortgage qualification",
+      "employment",
+      "job offer",
+      "closing"
+    ]
+  },
+  {
+    "slug": "charlotte-heritage-tree-buildable-lot-screen",
+    "title": "A Charlotte lot can fit the house and still have a tree conflict",
+    "description": "Put potentially protected trees and the construction path on a sketch before pricing a Charlotte infill lot.",
+    "category": "Local Planning",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "tags": [
+      "Charlotte",
+      "land acquisition",
+      "tree preservation",
+      "infill"
+    ]
   }
 ]

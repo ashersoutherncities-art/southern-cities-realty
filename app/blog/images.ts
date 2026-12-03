@@ -308,5 +308,8 @@ export const blogImages: Record<string,BlogImage> = {
   "north-carolina-built-upon-area-patio-driveway-addition": {"src": "/blog/north-carolina-built-upon-area-patio-driveway-addition.svg", "alt": "Conceptual lot diagram with a home, driveway and planned addition beside a stormwater checklist."},
   "north-carolina-adu-rental-income-mortgage-qualifying": {"src": "/blog/north-carolina-adu-rental-income-mortgage-qualifying.svg", "alt": "Illustration of a house and separate small dwelling alongside three checks for rental income."},
   "north-carolina-brownfields-recorded-notice-buyer-checklist": {"src": "/blog/north-carolina-brownfields-recorded-notice-buyer-checklist.svg", "alt": "Conceptual parcel with a hatched area and utility route next to three brownfields diligence checks."},
-  "north-carolina-deed-excise-tax-check-settlement": {"src": "/blog/north-carolina-deed-excise-tax-check-settlement.svg", "alt": "Illustration of a recorded document and calculator beside steps for checking state deed excise tax."}
+  "north-carolina-deed-excise-tax-check-settlement": {"src": "/blog/north-carolina-deed-excise-tax-check-settlement.svg", "alt": "Illustration of a recorded document and calculator beside steps for checking state deed excise tax."},
+  "north-carolina-short-sale-approval-seller-checklist": {"src": "/blog/north-carolina-short-sale-approval-seller-checklist.svg", "alt": "Illustration of a house and settlement papers alongside three checks for short-sale approval."},
+  "mortgage-job-change-before-closing-north-carolina": {"src": "/blog/mortgage-job-change-before-closing-north-carolina.svg", "alt": "Illustration of an employment offer and calendar alongside three mortgage timing checks."},
+  "charlotte-heritage-tree-buildable-lot-screen": {"src": "/blog/charlotte-heritage-tree-buildable-lot-screen.svg", "alt": "Conceptual Charlotte lot plan with an outlined tree root zone overlapping a driveway."}
 }

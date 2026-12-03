@@ -4941,5 +4941,149 @@ export const articles:Article[] = [
       "Keep the final statement for your records."
     ],
     "caveat": "Educational guidance, not legal or tax advice. Confirm your deed, exemptions, county charges and final figures with your closing attorney."
+  },
+  {
+    "slug": "north-carolina-short-sale-approval-seller-checklist",
+    "title": "Selling a North Carolina home short? Check what the lender actually agreed to",
+    "description": "Use the written approval, the draft settlement statement and your closing calendar to catch gaps before signing.",
+    "category": "Selling",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "tags": [
+      "short sale",
+      "mortgage payoff",
+      "settlement",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Estimate what will actually reach the lender",
+        "paragraphs": [
+          "A sale price above the mortgage balance can still leave a shortfall once selling expenses come out. Ask the closing attorney for a current payoff and a draft net sheet. Compare the proposed amount going to the lender with the payoff on the same date. Use the written payoff, not the principal balance on your last monthly statement.",
+          "Suppose a fictional home sells for $220,000, selling costs total $14,000, and one loan requires $214,000 to pay off. The sale would send $206,000 to that lender, leaving an $8,000 gap if no one contributes cash. If you cannot cover the gap, ask the servicer about its short-sale review, what documentation it accepts, and whether anyone else must approve."
+        ],
+        "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-short-sale-en-290/",
+        "sourceLabel": "Consumer Financial Protection Bureau: What is a short sale?"
+      },
+      {
+        "title": "Read the written approval against the settlement statement",
+        "paragraphs": [
+          "An acknowledgment only tells you the servicer has the packet. Before relying on approval, have your attorney compare the written terms with the actual buyer, proposed settlement date, required net amount and any limits on expenses or payments to other parties. Find out whether a changed price, credit or date requires another written approval.",
+          "Give the attorney a list of every known loan or lien, including a home equity line even if you are no longer drawing on it. Ask who can clear each lien and what remains open. A first lender’s approval does not answer those questions for a second lender."
+        ]
+      },
+      {
+        "title": "Ask separately about the remaining debt",
+        "paragraphs": [
+          "Have counsel check two things: whether the lien will be released so the sale can close, and whether the lender can pursue you for any unpaid balance after the sale. Clearing the property for transfer does not by itself establish that the lender waived collection. If the lender agrees to forgive the deficiency, get the waiver in writing and keep it.",
+          "If foreclosure is underway, have counsel check the actual dates and ask the servicer what, if anything, has changed in writing. Do not assume negotiations moved a deadline. Ask a tax adviser about possible reporting of canceled debt before treating a waiver as the end of the financial issue."
+        ],
+        "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-short-sale-en-290/",
+        "sourceLabel": "CFPB guidance on deficiency waivers and housing counseling"
+      }
+    ],
+    "checklist": [
+      "Get payoff figures and a seller net sheet for the same estimated closing date.",
+      "List all liens and identify the party authorized to approve a reduced payoff.",
+      "Compare the approval with the final settlement figures and expiration date.",
+      "Have counsel confirm any deficiency waiver in writing and review any active foreclosure deadlines."
+    ],
+    "caveat": "This guide is educational, not legal or tax advice. Approval, lien release and any remaining liability depend on the actual loan and written terms. Consult a North Carolina closing attorney, the servicer and a tax adviser."
+  },
+  {
+    "slug": "mortgage-job-change-before-closing-north-carolina",
+    "title": "Changing jobs before a mortgage closing? Give the lender the dates first",
+    "description": "Ask how a new employer, pay structure or start date could change your mortgage file and closing timeline.",
+    "category": "Financing",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "tags": [
+      "mortgage qualification",
+      "employment",
+      "job offer",
+      "closing"
+    ],
+    "sections": [
+      {
+        "title": "Start with the income that qualified you",
+        "paragraphs": [
+          "If your current employer, overtime or commission helped qualify you, tell your lender about a change as soon as you have details. Give the final day at the current job, the new start date, base pay, expected hours, variable pay and any offer conditions. A higher headline salary does not tell the lender which parts it can count now.",
+          "For loans following Fannie Mae’s guide, lenders confirm employment late in the process and must resolve employment changes or discrepancies. The guide’s standard timing for employment income is within 10 business days before or on the note date, with qualified alternatives and exceptions. Ask your lender which program it is using and when it will need to recheck your file."
+        ],
+        "source": "https://selling-guide.fanniemae.com/sel/b3-3.1-04/verbal-verification-employment",
+        "sourceLabel": "Fannie Mae: Verbal verification of employment"
+      },
+      {
+        "title": "Ask whether the offer letter can support the timing",
+        "paragraphs": [
+          "Some Fannie Mae purchase loans can use a qualifying employment offer or contract. Documentation differs depending on whether a paystub will be available before loan delivery. Where the lender uses the option without that paystub, restrictions apply to the property and income used, and the file may need evidence of sufficient funds. Ask what applies before assuming your new pay will count.",
+          "For example, if you plan to sign the mortgage next Friday and start the job two weeks later, ask which day the lender needs to verify employment or confirm the offer, whether offer conditions are resolved, and whether the gap adds a cash requirement. A delayed start can affect both the loan and your household budget."
+        ],
+        "source": "https://selling-guide.fanniemae.com/sel/b3-3.3-03/employment-offers-or-contracts",
+        "sourceLabel": "Fannie Mae: Employment offers or contracts"
+      },
+      {
+        "title": "Put the updated mortgage and purchase dates on one page",
+        "paragraphs": [
+          "Write down the note date, rate lock expiration, final day at the old job, start date, expected first paycheck and any verification deadline. Ask what could move the closing date and what documentation would let underwriting keep it. If the answer changes your timeline, coordinate with your broker and closing attorney before assuming a contract deadline can move.",
+          "Keep an updated budget for the gap before that first paycheck. If a bonus or commission is uncertain, test what the payment feels like on base pay alone, even if the lender can count more."
+        ]
+      }
+    ],
+    "checklist": [
+      "Tell the lender about changes in employer, pay, hours or start date.",
+      "Save the signed offer and list any contingencies or pay changes.",
+      "Ask what income is usable, what proof is missing and when it must arrive.",
+      "Check the first-paycheck gap separately from the cash required at closing."
+    ],
+    "caveat": "Loan programs, lender requirements and contract deadlines differ. Confirm your documentation and eligibility with your own lender and review any timing concerns with your North Carolina closing attorney."
+  },
+  {
+    "slug": "charlotte-heritage-tree-buildable-lot-screen",
+    "title": "A Charlotte lot can fit the house and still have a tree conflict",
+    "description": "Put potentially protected trees and the construction path on a sketch before pricing a Charlotte infill lot.",
+    "category": "Local Planning",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "tags": [
+      "Charlotte",
+      "land acquisition",
+      "tree preservation",
+      "infill"
+    ],
+    "sections": [
+      {
+        "title": "Spot the constraint while you can still change the plan",
+        "paragraphs": [
+          "Before pricing a Charlotte lot for new construction, map large trees alongside lot lines and the proposed house. Charlotte’s definition of a heritage tree generally looks at trees native to North Carolina with a trunk diameter of at least 30 inches at breast height. Ask a qualified arborist to identify the species and measure the tree. A quick look from the street is not confirmation.",
+          "Verify whether Charlotte’s ordinance governs the parcel. A Charlotte mailing address alone is not proof that the same local rules apply. Pull earlier approvals as well: a previously approved site plan can matter to which trees are protected."
+        ],
+        "source": "https://charlotteudo.org/articles/part-i-ordinance-introduction/article-2-rules-of-construction-abbreviations-definitions",
+        "sourceLabel": "Charlotte Unified Development Ordinance: Definitions"
+      },
+      {
+        "title": "Draw the construction path, not just the finished house",
+        "paragraphs": [
+          "Compare the tree and its critical root zone with the intended driveway, service trenches, grading, equipment route and staging area. The house footprint can miss the trunk while the construction route still conflicts with the roots. Show that conflict on a sketch your surveyor, civil designer and arborist can discuss together.",
+          "Charlotte’s Article 20 addresses heritage-tree preservation and when a tree work permit or an approved development plan is needed. Ask Urban Forestry which requirements and any mitigation apply to your particular layout before clearing or disturbing the site."
+        ],
+        "source": "https://charlotteudo.org/articles/part-viii-general-development-zoning-standards/article-20-landscape-screening-tree-preservation",
+        "sourceLabel": "Charlotte Unified Development Ordinance: Tree preservation and permits"
+      },
+      {
+        "title": "Compare the cost of keeping the tree with the cost of moving the plan",
+        "paragraphs": [
+          "Price a layout that retains the tree and changes the driveway or footprint. Include redesign, tree protection, staging and the actual utility route. If the site team identifies a possible permitted removal, price it as a separate scenario with time and mitigation costs, not as a known approval. If neither layout works at the asking price, that is a purchase decision you can make before spending on detailed plans.",
+          "Keep the most recent sketch, dated city feedback and cost assumptions together. If the only layout supporting your offer depends on unresolved tree work, make the uncertainty explicit rather than valuing the lot as if the approval were already in hand."
+        ]
+      }
+    ],
+    "checklist": [
+      "Confirm the regulating jurisdiction and request any existing site approvals.",
+      "Ask an arborist about the tree’s species, diameter and protected area.",
+      "Overlay the building, driveway, grading, utilities and equipment access.",
+      "Price a preservation layout and confirm the permit path before assuming removal."
+    ],
+    "caveat": "This is an early screening guide, not a survey, arborist opinion or permit determination. Verify current rules and the specific design with Charlotte and qualified site professionals."
   }
 ]

@@ -62,3 +62,9 @@ Original conceptual editorial vectors drawn with geometric shapes and text. No t
 - north-carolina-adu-rental-income-mortgage-qualifying.svg
 - north-carolina-brownfields-recorded-notice-buyer-checklist.svg
 - north-carolina-deed-excise-tax-check-settlement.svg
+
+### December 3, 2026
+Original conceptual SVGs drawn from geometric shapes and text. No third-party assets or real properties.
+- north-carolina-short-sale-approval-seller-checklist.svg
+- mortgage-job-change-before-closing-north-carolina.svg
+- charlotte-heritage-tree-buildable-lot-screen.svg
