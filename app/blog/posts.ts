@@ -469,5 +469,47 @@ export const posts: Post[] = [{slug:'home-value-estimate-appraisal-inspection',t
       "tree preservation",
       "infill"
     ]
+  },
+  {
+    "slug": "mortgage-gift-funds-transfer-paper-trail-north-carolina",
+    "title": "Using a gift for your down payment? Check the paper trail before moving the money",
+    "description": "Ask who can give, how to document the transfer, and what to do if the amount changes before closing.",
+    "category": "Financing",
+    "date": "2026-12-04",
+    "readTime": "2 min read",
+    "tags": [
+      "gift funds",
+      "down payment",
+      "closing costs",
+      "North Carolina"
+    ]
+  },
+  {
+    "slug": "va-loan-assumption-seller-release-entitlement-north-carolina",
+    "title": "Selling with a VA loan assumption? Ask separately about release and entitlement",
+    "description": "Ask the servicer what the assumption does to the seller’s liability and the VA benefit available for a future purchase.",
+    "category": "Selling",
+    "date": "2026-12-04",
+    "readTime": "2 min read",
+    "tags": [
+      "VA loan",
+      "mortgage assumption",
+      "entitlement",
+      "North Carolina"
+    ]
+  },
+  {
+    "slug": "north-carolina-voucher-rental-approval-first-payment",
+    "title": "Renting to a voucher household? Put agency approval and first payment on the calendar",
+    "description": "A North Carolina landlord’s checklist for tenancy paperwork, rent review, inspection and the first housing assistance payment.",
+    "category": "Investing",
+    "date": "2026-12-04",
+    "readTime": "2 min read",
+    "tags": [
+      "housing choice vouchers",
+      "rent reasonableness",
+      "rental operations",
+      "North Carolina"
+    ]
   }
 ]

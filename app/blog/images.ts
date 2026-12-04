@@ -311,5 +311,8 @@ export const blogImages: Record<string,BlogImage> = {
   "north-carolina-deed-excise-tax-check-settlement": {"src": "/blog/north-carolina-deed-excise-tax-check-settlement.svg", "alt": "Illustration of a recorded document and calculator beside steps for checking state deed excise tax."},
   "north-carolina-short-sale-approval-seller-checklist": {"src": "/blog/north-carolina-short-sale-approval-seller-checklist.svg", "alt": "Illustration of a house and settlement papers alongside three checks for short-sale approval."},
   "mortgage-job-change-before-closing-north-carolina": {"src": "/blog/mortgage-job-change-before-closing-north-carolina.svg", "alt": "Illustration of an employment offer and calendar alongside three mortgage timing checks."},
-  "charlotte-heritage-tree-buildable-lot-screen": {"src": "/blog/charlotte-heritage-tree-buildable-lot-screen.svg", "alt": "Conceptual Charlotte lot plan with an outlined tree root zone overlapping a driveway."}
+  "charlotte-heritage-tree-buildable-lot-screen": {"src": "/blog/charlotte-heritage-tree-buildable-lot-screen.svg", "alt": "Conceptual Charlotte lot plan with an outlined tree root zone overlapping a driveway."},
+  "mortgage-gift-funds-transfer-paper-trail-north-carolina": {"src": "/blog/mortgage-gift-funds-transfer-paper-trail-north-carolina.svg", "alt": "Illustrated transfer checklist with a donor, a signed letter and payment evidence."},
+  "va-loan-assumption-seller-release-entitlement-north-carolina": {"src": "/blog/va-loan-assumption-seller-release-entitlement-north-carolina.svg", "alt": "Illustrated house and two separate folders for release of liability and loan entitlement."},
+  "north-carolina-voucher-rental-approval-first-payment": {"src": "/blog/north-carolina-voucher-rental-approval-first-payment.svg", "alt": "Illustrated calendar and checklist for voucher paperwork, inspection and the first assistance payment."}
 }

@@ -68,3 +68,9 @@ Original conceptual SVGs drawn from geometric shapes and text. No third-party as
 - north-carolina-short-sale-approval-seller-checklist.svg
 - mortgage-job-change-before-closing-north-carolina.svg
 - charlotte-heritage-tree-buildable-lot-screen.svg
+
+### December 4, 2026
+Original conceptual SVG illustrations; no external assets or real properties depicted.
+- mortgage-gift-funds-transfer-paper-trail-north-carolina.svg
+- va-loan-assumption-seller-release-entitlement-north-carolina.svg
+- north-carolina-voucher-rental-approval-first-payment.svg

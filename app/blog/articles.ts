@@ -5085,5 +5085,151 @@ export const articles:Article[] = [
       "Price a preservation layout and confirm the permit path before assuming removal."
     ],
     "caveat": "This is an early screening guide, not a survey, arborist opinion or permit determination. Verify current rules and the specific design with Charlotte and qualified site professionals."
+  },
+  {
+    "slug": "mortgage-gift-funds-transfer-paper-trail-north-carolina",
+    "title": "Using a gift for your down payment? Check the paper trail before moving the money",
+    "description": "Ask who can give, how to document the transfer, and what to do if the amount changes before closing.",
+    "category": "Financing",
+    "tags": [
+      "gift funds",
+      "down payment",
+      "closing costs",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Ask who can give and what the gift can cover",
+        "paragraphs": [
+          "Before the donor transfers money, tell your lender the relationship, amount, property type and intended use. Fannie Mae permits qualifying personal gifts on principal residences and second homes, subject to borrower contribution requirements. Its standard personal-gift rule does not allow gift funds on investment properties. A program that permits a gift may still require some of your own funds.",
+          "Do not promise repayment and call the money a gift. If your arrangement is a loan or you have discussed paying the donor back, explain that to the lender before counting it toward cash to close."
+        ],
+        "source": "https://guide-selling.fanniemae.com/sel/b3-4.3-04/personal-gifts",
+        "sourceLabel": "Fannie Mae Selling Guide: Personal gifts"
+      },
+      {
+        "title": "Get the letter and the transfer evidence lined up",
+        "paragraphs": [
+          "Ask your lender for its preferred gift letter and upload process. The Fannie Mae guide requires a signed donor letter that identifies the amount and donor relationship and states that repayment is not expected. The lender must also verify the transfer or the donor’s available funds under the guide’s documentation rules.",
+          "Ask whether the money should go to you or directly to the closing agent, and what proof to retain for that route. Use the lender’s secure upload method for records, and verify any closing payment instructions by calling a trusted number before sending funds."
+        ],
+        "source": "https://guide-selling.fanniemae.com/sel/b3-4.3-04/personal-gifts",
+        "sourceLabel": "Fannie Mae Selling Guide: Letter and transfer verification"
+      },
+      {
+        "title": "If the gift changes, recalculate before closing day",
+        "paragraphs": [
+          "Suppose your plan counts on a $12,000 gift and the donor can only send $9,000. That is a $3,000 funding gap before anything else changes. Show the lender the revised amount right away. Reconcile it against the most recent cash-to-close estimate, rather than assuming the original approval still reflects your funds.",
+          "Until the lender confirms the revised source and the closing attorney confirms the payment steps, treat the gift as pending. Keep a record of what is coming from the donor, what is coming from you, and who is responsible for sending it."
+        ]
+      }
+    ],
+    "checklist": [
+      "Confirm the donor qualifies for your actual loan program.",
+      "Get the lender’s gift-letter and transfer instructions before moving money.",
+      "Use secure channels for documents and verify payment instructions independently.",
+      "Report changes to the amount or source and recheck cash to close."
+    ],
+    "caveat": "This guide describes Fannie Mae’s standard personal-gift rules as an example, not every lender or loan program. Confirm your own requirements with your lender and North Carolina closing attorney.",
+    "date": "2026-12-04",
+    "readTime": "2 min read"
+  },
+  {
+    "slug": "va-loan-assumption-seller-release-entitlement-north-carolina",
+    "title": "Selling with a VA loan assumption? Ask separately about release and entitlement",
+    "description": "Ask the servicer what the assumption does to the seller’s liability and the VA benefit available for a future purchase.",
+    "category": "Selling",
+    "tags": [
+      "VA loan",
+      "mortgage assumption",
+      "entitlement",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "An assumption is a servicer process, not just a sale term",
+        "paragraphs": [
+          "An assumed loan can let a buyer take over an existing mortgage under its terms. For a VA-guaranteed loan, it is not enough that the buyer agrees to make the payments. Ask the servicer or authorized VA representative for the formal process, including approval, documentation and timing.",
+          "Get the loan balance and identify who is handling the assumption before estimating proceeds or promising a closing date. The buyer’s ability to cover the gap between the price and the assumed balance is a separate question."
+        ],
+        "source": "https://uscode.house.gov/us/usc/119-142/t38/s3714/",
+        "sourceLabel": "38 U.S.C. § 3714: Assumptions and release from liability"
+      },
+      {
+        "title": "Get answers to two different seller questions",
+        "paragraphs": [
+          "First ask what written documentation will confirm your release from liability. Then ask what happens to the VA entitlement attached to the loan. A release of liability does not by itself restore the entitlement used for that loan.",
+          "VA guidance describes substitution when an eligible Veteran buyer with sufficient entitlement substitutes it in the assumption process. A buyer’s ability to qualify for an assumption is not the same as their ability to substitute entitlement. If your next purchase depends on VA financing, ask VA and your next lender to confirm what entitlement would be available in your actual scenario."
+        ],
+        "source": "https://benefits.va.gov/WARMS/docs/admin26/pamphlet/pam26_7/vap26-7-chapter5-how-to-process-va-loans-and-submit-them-to-va.pdf",
+        "sourceLabel": "VA Lenders Handbook: Assumptions and substitution"
+      },
+      {
+        "title": "Compare the assumption with a payoff using your next move",
+        "paragraphs": [
+          "Create two columns. Under a normal payoff, record the estimated seller proceeds and closing timeline. Under an assumption, record the buyer’s available funds, approval timeline, what will prove your release, and whether substitution is expected. Write unknown if an answer is not available.",
+          "If you plan to buy another home soon, do not compare the offers by price alone. A delay or uncertainty about your next financing can matter more than a small price difference. Ask your closing attorney how to align transaction deadlines with the servicer’s written process."
+        ]
+      }
+    ],
+    "checklist": [
+      "Ask the servicer for a formal assumption checklist and timing.",
+      "Confirm how the buyer plans to fund the difference from the existing balance.",
+      "Request written answers on release of liability and substitution of entitlement.",
+      "Check your next purchase’s financing before committing to assumption-dependent dates."
+    ],
+    "caveat": "Review your loan documents and the current VA and servicer requirements with your lender and North Carolina closing attorney. An assumption, release, substitution or future loan approval is not guaranteed.",
+    "date": "2026-12-04",
+    "readTime": "2 min read"
+  },
+  {
+    "slug": "north-carolina-voucher-rental-approval-first-payment",
+    "title": "Renting to a voucher household? Put agency approval and first payment on the calendar",
+    "description": "A North Carolina landlord’s checklist for tenancy paperwork, rent review, inspection and the first housing assistance payment.",
+    "category": "Investing",
+    "tags": [
+      "housing choice vouchers",
+      "rent reasonableness",
+      "rental operations",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Identify the agency and start with the right packet",
+        "paragraphs": [
+          "The Housing Choice Voucher process starts with the public housing agency that will administer the tenancy. Once a household identifies a unit, ask that agency which Request for Tenancy Approval documents it needs, how to submit them and who can confirm receipt. In the Charlotte area, INLIVIAN publishes its own instructions for participating property owners.",
+          "Write down proposed rent, owner-paid and tenant-paid utilities, the unit address, and who can provide access for inspection. Ask the agency how rent reasonableness and its approval process apply to this unit. A published payment standard is not an approval of your asking rent."
+        ],
+        "source": "https://www.inlivian.com/housingforeveryone/",
+        "sourceLabel": "INLIVIAN: Housing provider participation"
+      },
+      {
+        "title": "Plan a real inspection and repair window",
+        "paragraphs": [
+          "Separate marketing-ready from inspection-ready. Walk the actual unit, test utilities and fixtures, and use the administering agency’s current checklist. Ask which inspection standard and scheduling process it uses, how it handles failed items and how a reinspection could move the date.",
+          "Do not treat a proposed move-in date as a completed approval. Ask the agency when the lease and required addendum should be signed, when the household may take possession, and what documents are needed before the housing assistance payment contract can be executed."
+        ],
+        "source": "https://www.hud.gov/sites/default/files/PIH/documents/HCV-Guidebook_Housing-Search-and-Leasing-Chapter_June-2025.pdf",
+        "sourceLabel": "HUD Housing Choice Voucher Guidebook: Housing search and leasing"
+      },
+      {
+        "title": "Track approval, lease start and cash receipt separately",
+        "paragraphs": [
+          "In your rent ledger, keep the tenant share and agency share on separate lines once confirmed. Record the approved rent, assistance contract start date, lease effective date and first expected disbursement. Ask the agency how it handles the first payment rather than assuming it arrives on the day keys change hands.",
+          "Underwrite an extra vacancy or collection buffer as a scenario if inspection, repairs or onboarding push the timeline. This is a cash-planning assumption, not a prediction of what the agency will pay. Reconcile the first deposit to the agency’s written terms so you can distinguish timing from a true shortage."
+        ],
+        "source": "https://www.hud.gov/helping-americans/housing-choice-vouchers-landlord-forms",
+        "sourceLabel": "HUD: Voucher landlord forms and housing assistance payments contract"
+      }
+    ],
+    "checklist": [
+      "Identify the administering agency and use its current packet.",
+      "Verify the unit address, rent request and utility responsibilities.",
+      "Plan inspection access, repair capacity and a backup date.",
+      "Record the approved tenant share, agency share and first payment separately."
+    ],
+    "caveat": "This is an operating checklist, not legal advice. Confirm current property-specific requirements with the administering agency, follow applicable fair housing and local rules, and do not promise a move-in date before the agency confirms it.",
+    "date": "2026-12-04",
+    "readTime": "2 min read"
   }
 ]
