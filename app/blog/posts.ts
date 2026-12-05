@@ -511,5 +511,47 @@ export const posts: Post[] = [{slug:'home-value-estimate-appraisal-inspection',t
       "rental operations",
       "North Carolina"
     ]
+  },
+  {
+    "slug": "temporary-mortgage-buydown-full-payment-north-carolina",
+    "title": "A temporary mortgage buydown lowers early payments, not the note rate",
+    "description": "Compare a seller-funded buydown with a price reduction by checking the full payment and the written agreement.",
+    "category": "Financing",
+    "tags": [
+      "temporary buydown",
+      "seller credits",
+      "mortgage",
+      "North Carolina"
+    ],
+    "date": "2026-12-05",
+    "readTime": "2 min read"
+  },
+  {
+    "slug": "north-carolina-property-tax-appeal-evidence-packet",
+    "title": "Appealing a North Carolina property assessment? Build the case around the right date",
+    "description": "Use the county’s valuation date, correct property facts and well-matched sales to prepare a reviewable appeal.",
+    "category": "Ownership",
+    "tags": [
+      "property tax",
+      "county assessment",
+      "comparable sales",
+      "North Carolina"
+    ],
+    "date": "2026-12-05",
+    "readTime": "2 min read"
+  },
+  {
+    "slug": "charlotte-flip-resale-timeline-carry-stress-test",
+    "title": "Underwriting a Charlotte flip? Test the resale timeline separately from the price",
+    "description": "Turn neighborhood comparable sales into a listing and closing calendar, then price an extra 30 or 60 days of carry.",
+    "category": "Investing",
+    "tags": [
+      "Charlotte",
+      "flips",
+      "holding costs",
+      "resale"
+    ],
+    "date": "2026-12-05",
+    "readTime": "2 min read"
   }
 ]

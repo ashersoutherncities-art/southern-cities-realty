@@ -5231,5 +5231,142 @@ export const articles:Article[] = [
     "caveat": "This is an operating checklist, not legal advice. Confirm current property-specific requirements with the administering agency, follow applicable fair housing and local rules, and do not promise a move-in date before the agency confirms it.",
     "date": "2026-12-04",
     "readTime": "2 min read"
+  },
+  {
+    "slug": "temporary-mortgage-buydown-full-payment-north-carolina",
+    "title": "A temporary mortgage buydown lowers early payments, not the note rate",
+    "description": "Compare a seller-funded buydown with a price reduction by checking the full payment and the written agreement.",
+    "category": "Financing",
+    "tags": [
+      "temporary buydown",
+      "seller credits",
+      "mortgage",
+      "North Carolina"
+    ],
+    "checklist": [
+      "Get the note-rate payment and a year-by-year subsidy schedule.",
+      "Compare closing cash and ongoing cost on the same loan assumptions.",
+      "Confirm allowable credits and payoff treatment in writing.",
+      "Budget for the full payment without a refinance."
+    ],
+    "caveat": "Educational guidance, not a rate quote or personalized lending advice. Confirm your program, credit limits and agreement with your lender.",
+    "date": "2026-12-05",
+    "readTime": "2 min read",
+    "sections": [
+      {
+        "title": "Start with the payment after the subsidy",
+        "paragraphs": [
+          "A listing may lead with the first-year payment. Ask your lender to show the monthly principal and interest at the rate written on the mortgage note, then add realistic taxes, homeowners insurance, mortgage insurance if applicable and association dues. Build your budget around that full amount. The lower early payment can help with moving expenses, but it is not a good reason to stretch for a house you cannot afford after the subsidy ends.",
+          "For loans governed by Fannie Mae’s temporary buydown rules, the mortgage note keeps its permanent terms, and the lender qualifies the borrower using the note rate without counting the subsidy. Other programs can have different requirements."
+        ],
+        "source": "https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns",
+        "sourceLabel": "Fannie Mae Selling Guide: temporary interest rate buydowns"
+      },
+      {
+        "title": "Compare three uses for the seller’s dollars",
+        "paragraphs": [
+          "Ask the lender and your agent to compare a temporary buydown, a lower sale price and a credit against allowable closing costs. Keep the loan term, down payment assumptions and quote date consistent. For each option, write down cash due at closing, the payments by year and the expected loan balance at the same future date. A smaller price can reduce the amount borrowed, while a buydown targets early monthly cash flow. A credit can matter more if cash at closing is your constraint.",
+          "Do not assume every dollar is interchangeable. Ask whether the program permits that source and amount of subsidy or credit. If you compare offers from different lenders, also check whether both rates are locked and whether either quote includes points."
+        ],
+        "source": "https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/",
+        "sourceLabel": "Consumer Financial Protection Bureau: reviewing Loan Estimates"
+      },
+      {
+        "title": "Read the agreement before relying on a refinance",
+        "paragraphs": [
+          "Find the exact payment-change dates and ask how unused funds are handled if you sell or pay off the loan early. Get the answer in writing. Then run the budget assuming you keep the original loan and never refinance. If it only works with future lower rates, the subsidy is covering up an affordability gap."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "north-carolina-property-tax-appeal-evidence-packet",
+    "title": "Appealing a North Carolina property assessment? Build the case around the right date",
+    "description": "Use the county’s valuation date, correct property facts and well-matched sales to prepare a reviewable appeal.",
+    "category": "Ownership",
+    "tags": [
+      "property tax",
+      "county assessment",
+      "comparable sales",
+      "North Carolina"
+    ],
+    "checklist": [
+      "Save the assessment notice, parcel card and filing deadline.",
+      "Verify the relevant valuation date.",
+      "Pair each factual correction with supporting evidence.",
+      "Explain each comparable sale and save proof of filing."
+    ],
+    "caveat": "This is a preparation checklist, not a valuation or legal or tax advice. Verify current local procedures and seek professional advice for a disputed valuation.",
+    "date": "2026-12-05",
+    "readTime": "2 min read",
+    "sections": [
+      {
+        "title": "Separate the assessed value from the amount due",
+        "paragraphs": [
+          "Start with the county notice. Write down the parcel number, assessed value, effective valuation date and local filing deadline. A bigger tax bill is a reason to look, but it is not by itself evidence that the assessed value is wrong. If your concern is a charge, exemption or billing error rather than value, ask the county which process applies before filing.",
+          "North Carolina’s Department of Revenue explains that property owners generally start with the county process. Verify your county’s filing instructions and deadline directly; do not assume an informal conversation preserves the formal appeal deadline."
+        ],
+        "source": "https://www.ncdor.gov/taxes-forms/property-tax/property-tax-appeal-process",
+        "sourceLabel": "North Carolina Department of Revenue: property tax appeal process"
+      },
+      {
+        "title": "Correct the property record before choosing sales",
+        "paragraphs": [
+          "Obtain the county property card. Check whether it treats an unfinished area as finished, attributes an improvement to the wrong parcel or describes a feature that does not exist. For each point, pair the record entry with a legible photo, measurement, plan or other evidence and state what you believe needs correcting. If the issue is condition, make clear what existed on the relevant valuation date rather than relying on damage that happened later.",
+          "For a value appeal to the state Property Tax Commission, the Department of Revenue’s AV-14 guidance tells owners to address market value as of January 1 of the county’s last reappraisal year. Confirm the relevant date and standard for your issue before assembling evidence."
+        ],
+        "source": "https://www.ncdor.gov/av-14-north-carolina-property-tax-commission-notice-appeal-and-application-hearing",
+        "sourceLabel": "North Carolina Department of Revenue: AV-14 appeal guidance"
+      },
+      {
+        "title": "Make the comparisons easy to follow",
+        "paragraphs": [
+          "Put the subject and a few relevant closed sales on one page. Show the sale date, property type, size, condition and a short reason each belongs. A recent low sale of a smaller home is not inherently good evidence. If you suggest a different value, explain how your sources support it, save the complete submission and track the next deadline when a written decision arrives."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "charlotte-flip-resale-timeline-carry-stress-test",
+    "title": "Underwriting a Charlotte flip? Test the resale timeline separately from the price",
+    "description": "Turn neighborhood comparable sales into a listing and closing calendar, then price an extra 30 or 60 days of carry.",
+    "category": "Investing",
+    "tags": [
+      "Charlotte",
+      "flips",
+      "holding costs",
+      "resale"
+    ],
+    "checklist": [
+      "Screen comparable homes by finish, location and price bracket.",
+      "Separate days to contract from days to closing.",
+      "Price 30 and 60 extra days using actual carry.",
+      "Run a price haircut independently and then combine the stresses."
+    ],
+    "caveat": "The monthly carry example is illustrative, not a market quote. City statistics do not predict an individual sale, and the loan’s maturity and extension terms need property-specific review.",
+    "date": "2026-12-05",
+    "readTime": "2 min read",
+    "sections": [
+      {
+        "title": "Use metro data to ask a question, not answer it",
+        "paragraphs": [
+          "Canopy MLS reported that in October 2026 the city of Charlotte had 824 closings, down 19% from a year earlier, while available inventory rose 18.4% to 3,950 homes. Average days on market increased from 49 to 51. Those measures can move at different speeds: a 19% drop in closings does not mean your listing will take 19% longer to sell. Use the city data as a reason to test liquidity, not as the marketing time for a specific property."
+        ],
+        "source": "https://www.canopyrealtors.com/press-releases/11/23/2026/housing-activity-slowed-across-charlotte-region-in-October",
+        "sourceLabel": "Canopy Realtor Association: October 2026 market report"
+      },
+      {
+        "title": "Build the timeline from buyers’ actual options",
+        "paragraphs": [
+          "Ask your broker for recent sales of similar finished homes in the same price bracket, and compare active and pending inventory. Where available, record relisting history, days to contract, and days from contract to closing as distinct fields. A flip needs time not only to find a buyer but also to work through inspections, appraisal and financing. Put completion, list date, expected contract and expected payoff on separate lines. Treat a comparable’s quick sale as a data point, not the base case on its own."
+        ]
+      },
+      {
+        "title": "Run two separate stresses, then combine them",
+        "paragraphs": [
+          "First hold the resale price constant and push closing out by 30 and 60 days. Include incremental loan interest based on the actual drawn balance and loan terms, plus taxes, insurance, utilities and upkeep. As an illustration, at $2,800 in monthly carry, two extra months cost about $5,600 before any loan extension fee. Next hold timing constant and cut the exit price independently. In the combined case, check both profit and whether you have the cash to reach closing. A project can still show a profit and run short on cash before it sells."
+        ]
+      }
+    ]
   }
 ]

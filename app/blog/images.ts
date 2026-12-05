@@ -314,5 +314,17 @@ export const blogImages: Record<string,BlogImage> = {
   "charlotte-heritage-tree-buildable-lot-screen": {"src": "/blog/charlotte-heritage-tree-buildable-lot-screen.svg", "alt": "Conceptual Charlotte lot plan with an outlined tree root zone overlapping a driveway."},
   "mortgage-gift-funds-transfer-paper-trail-north-carolina": {"src": "/blog/mortgage-gift-funds-transfer-paper-trail-north-carolina.svg", "alt": "Illustrated transfer checklist with a donor, a signed letter and payment evidence."},
   "va-loan-assumption-seller-release-entitlement-north-carolina": {"src": "/blog/va-loan-assumption-seller-release-entitlement-north-carolina.svg", "alt": "Illustrated house and two separate folders for release of liability and loan entitlement."},
-  "north-carolina-voucher-rental-approval-first-payment": {"src": "/blog/north-carolina-voucher-rental-approval-first-payment.svg", "alt": "Illustrated calendar and checklist for voucher paperwork, inspection and the first assistance payment."}
+  "north-carolina-voucher-rental-approval-first-payment": {"src": "/blog/north-carolina-voucher-rental-approval-first-payment.svg", "alt": "Illustrated calendar and checklist for voucher paperwork, inspection and the first assistance payment."},
+  "temporary-mortgage-buydown-full-payment-north-carolina": {
+    "src": "/blog/temporary-mortgage-buydown-full-payment-north-carolina.svg",
+    "alt": "Three ascending payment bars beside a mortgage document, illustrating the end of a temporary subsidy."
+  },
+  "north-carolina-property-tax-appeal-evidence-packet": {
+    "src": "/blog/north-carolina-property-tax-appeal-evidence-packet.svg",
+    "alt": "A parcel sketch, dated property card and comparable-sale documents arranged as a tax appeal packet."
+  },
+  "charlotte-flip-resale-timeline-carry-stress-test": {
+    "src": "/blog/charlotte-flip-resale-timeline-carry-stress-test.svg",
+    "alt": "A resale timeline with separate listing, contract and closing markers over a running carry-cost line."
+  }
 }

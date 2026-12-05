@@ -74,3 +74,9 @@ Original conceptual SVG illustrations; no external assets or real properties dep
 - mortgage-gift-funds-transfer-paper-trail-north-carolina.svg
 - va-loan-assumption-seller-release-entitlement-north-carolina.svg
 - north-carolina-voucher-rental-approval-first-payment.svg
+
+### December 5, 2026
+Original conceptual illustrations drawn with vector shapes; no external assets or actual properties depicted.
+- temporary-mortgage-buydown-full-payment-north-carolina.svg
+- north-carolina-property-tax-appeal-evidence-packet.svg
+- charlotte-flip-resale-timeline-carry-stress-test.svg
