@@ -553,5 +553,47 @@ export const posts: Post[] = [{slug:'home-value-estimate-appraisal-inspection',t
     ],
     "date": "2026-12-05",
     "readTime": "2 min read"
+  },
+  {
+    "slug": "north-carolina-seller-possession-after-closing-handoff",
+    "title": "When the seller stays after closing, plan two handoffs",
+    "description": "Separate the North Carolina closing from move-out, then document occupancy, insurance and how the buyer actually receives the home.",
+    "category": "Buying & Selling",
+    "date": "2026-12-06",
+    "readTime": "2 min read",
+    "tags": [
+      "seller possession",
+      "rent-back",
+      "closing",
+      "North Carolina"
+    ]
+  },
+  {
+    "slug": "fannie-mae-investment-property-rent-qualification-north-carolina",
+    "title": "Buying a rental? The lender’s rent calculation is not your cash flow",
+    "description": "Work through Fannie Mae’s purchase calculation for a long-term investment property, then build a separate operating budget.",
+    "category": "Financing",
+    "date": "2026-12-06",
+    "readTime": "2 min read",
+    "tags": [
+      "Fannie Mae",
+      "rental income",
+      "investment property",
+      "North Carolina"
+    ]
+  },
+  {
+    "slug": "north-carolina-road-project-parcel-due-diligence",
+    "title": "Buying near a planned North Carolina road project? Check the parcel, not the pin",
+    "description": "Use the project number, dated drawings and parcel records to test what a future road project could change for a property.",
+    "category": "Local Planning",
+    "date": "2026-12-06",
+    "readTime": "2 min read",
+    "tags": [
+      "NCDOT",
+      "land",
+      "right of way",
+      "North Carolina"
+    ]
   }
 ]

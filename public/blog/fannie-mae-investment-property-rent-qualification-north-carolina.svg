@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#102f34"/>
+<rect x="60" y="65" width="1080" height="500" rx="30" fill="#153e42" stroke="#407a76" stroke-width="3"/>
+<text x="110" y="147" font-family="Arial,sans-serif" font-size="54" font-weight="700" fill="#f3fbfa">Qualifying rent</text>
+<text x="112" y="197" font-family="Arial,sans-serif" font-size="29" fill="#bde1d9">A lender worksheet, not profit.</text>
+<rect x="138" y="252" width="300" height="225" rx="20" fill="#e8f5f3"/><path d="M180 306h218m-218 51h218m-218 51h218" stroke="#b0d4cf" stroke-width="7"/><path d="M185 427h29v-25h-29zm78 0h29v-78h-29zm78 0h29V308h-29z" fill="#2c7a72"/><circle cx="427" cy="451" r="53" fill="#ffcb83"/><path d="M407 451l14 15 27-29" stroke="#173939" stroke-width="9" fill="none" stroke-linecap="round"/>
+<rect x="589" y="243" width="480" height="107" rx="14" fill="#e9f6f3"/>
+<rect x="589" y="373" width="480" height="107" rx="14" fill="#e9f6f3"/>
+<text x="625" y="285" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#225b56">LENDER TEST</text>
+<text x="625" y="323" font-family="Arial,sans-serif" font-size="27" fill="#193b40">75% of supported rent</text>
+<text x="625" y="415" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#225b56">OWNER BUDGET</text>
+<text x="625" y="453" font-family="Arial,sans-serif" font-size="27" fill="#193b40">Actual expenses</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#102f34"/>
+<rect x="60" y="65" width="1080" height="500" rx="30" fill="#153e42" stroke="#407a76" stroke-width="3"/>
+<text x="110" y="147" font-family="Arial,sans-serif" font-size="54" font-weight="700" fill="#f3fbfa">Closing is not move-out</text>
+<text x="112" y="197" font-family="Arial,sans-serif" font-size="29" fill="#bde1d9">Two dates. Two handoffs.</text>
+<path d="M115 386H520" stroke="#9ad9cd" stroke-width="11" stroke-linecap="round"/><circle cx="179" cy="386" r="35" fill="#ffcb83"/><circle cx="472" cy="386" r="35" fill="#ffcb83"/><path d="M154 292l25-24 25 24v53h-50z M443 312h62m-23-13v26m15-26v26" stroke="#f0f9f8" stroke-width="9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="589" y="243" width="480" height="107" rx="14" fill="#e9f6f3"/>
+<rect x="589" y="373" width="480" height="107" rx="14" fill="#e9f6f3"/>
+<text x="625" y="285" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#225b56">CLOSING</text>
+<text x="625" y="323" font-family="Arial,sans-serif" font-size="27" fill="#193b40">Loan + coverage</text>
+<text x="625" y="415" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#225b56">MOVE-OUT</text>
+<text x="625" y="453" font-family="Arial,sans-serif" font-size="27" fill="#193b40">Keys + condition</text>
+</svg>

@@ -326,5 +326,8 @@ export const blogImages: Record<string,BlogImage> = {
   "charlotte-flip-resale-timeline-carry-stress-test": {
     "src": "/blog/charlotte-flip-resale-timeline-carry-stress-test.svg",
     "alt": "A resale timeline with separate listing, contract and closing markers over a running carry-cost line."
-  }
+  },
+  "north-carolina-seller-possession-after-closing-handoff": {"src": "/blog/north-carolina-seller-possession-after-closing-handoff.svg", "alt": "A timeline with separate closing and move-out markers for the seller’s handoff."},
+  "fannie-mae-investment-property-rent-qualification-north-carolina": {"src": "/blog/fannie-mae-investment-property-rent-qualification-north-carolina.svg", "alt": "A two-column illustration contrasting a lender’s qualifying-rent worksheet with the owner’s operating budget."},
+  "north-carolina-road-project-parcel-due-diligence": {"src": "/blog/north-carolina-road-project-parcel-due-diligence.svg", "alt": "A conceptual road and parcel diagram showing a project pin away from the surveyed boundary."}
 }

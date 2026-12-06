@@ -5368,5 +5368,148 @@ export const articles:Article[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "north-carolina-seller-possession-after-closing-handoff",
+    "title": "When the seller stays after closing, plan two handoffs",
+    "description": "Separate the North Carolina closing from move-out, then document occupancy, insurance and how the buyer actually receives the home.",
+    "category": "Buying & Selling",
+    "tags": [
+      "seller possession",
+      "rent-back",
+      "closing",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Put possession on its own line",
+        "paragraphs": [
+          "If a North Carolina seller needs another week in the house, the question is not just whether the buyer is willing. It is what happens between closing and possession. NC REALTORS® explains that the standard Offer to Purchase and Contract normally calls for possession at closing, with exceptions such as a signed seller-possession agreement or an existing tenancy. Its Form 2A8-T is designed for short-term seller occupancy. Ask your broker and closing attorney which form fits rather than relying on an informal promise.",
+          "Write down the closing date and the separate move-out date and time. Identify what happens if closing shifts: the dates you penciled in for movers and cleaners should match what the signed documents actually require."
+        ],
+        "source": "https://www.ncrealtors.org/question/when-does-the-seller-have-to-turn-over-the-keys-if-the-seller-remains-in-possession-after-closing/",
+        "sourceLabel": "NC REALTORS®: possession and key delivery"
+      },
+      {
+        "title": "Settle the in-between responsibilities",
+        "paragraphs": [
+          "Before agreeing, give the lender and both insurers the actual occupancy dates. Ask whether the buyer’s loan permits the arrangement and when each policy needs to take effect, change or end. Have the closing attorney review how any occupancy payment is collected, who handles utilities and damage, and what the parties would do if an extension became necessary.",
+          "Do not assume that owning the property gives the buyer immediate access for painting, measuring or showing it. NC REALTORS® notes that standard seller-possession and residential lease forms treat entry differently. If access is important, ask the attorney to address it before signing."
+        ],
+        "source": "https://www.ncrealtors.org/question/seller-possession-after-closing-and-buyers-right-of-entry/",
+        "sourceLabel": "NC REALTORS®: entry during seller possession"
+      },
+      {
+        "title": "Make move-out a separate appointment",
+        "paragraphs": [
+          "Arrange a post-move-out visit before you take possession. Use the signed agreement and closing-day photos to check included items and condition. Collect agreed keys, remotes and access instructions, and confirm any smart devices the seller controls have been transferred or reset as required. If the seller has not moved out or something is missing, document what you found and call the closing attorney before taking action."
+        ]
+      }
+    ],
+    "checklist": [
+      "Ask your broker and attorney which occupancy agreement fits.",
+      "Confirm both dates, insurer treatment and lender approval before signing.",
+      "Document occupancy payments, access and utility responsibilities.",
+      "Set a separate move-out walkthrough and key handoff."
+    ],
+    "caveat": "This is a planning checklist, not legal or insurance advice. Your signed contract, loan conditions, coverage and attorney’s advice control your transaction.",
+    "date": "2026-12-06",
+    "readTime": "2 min read"
+  },
+  {
+    "slug": "fannie-mae-investment-property-rent-qualification-north-carolina",
+    "title": "Buying a rental? The lender’s rent calculation is not your cash flow",
+    "description": "Work through Fannie Mae’s purchase calculation for a long-term investment property, then build a separate operating budget.",
+    "category": "Financing",
+    "tags": [
+      "Fannie Mae",
+      "rental income",
+      "investment property",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Start with the rent the lender can document",
+        "paragraphs": [
+          "For the purchase of a one- to four-unit long-term investment property under the cited Fannie Mae guidance, the lender needs the applicable appraisal rent documentation: a Single-Family Comparable Rent Schedule (Form 1007) or Small Residential Income Property Appraisal Report (Form 1025). An executed lease transferring to the buyer is also required when applicable and must be supported by the relevant appraisal form. The lender must document the borrower’s current housing payment to use this subject-property rent in qualifying.",
+          "If the seller’s lease is well above market, give the lender both figures and the underlying documents. Do not build your offer around the idea that the lease alone will settle which rent qualifies."
+        ],
+        "source": "https://selling-guide.fanniemae.com/sel/b3-3.8-02/rental-income-subject-property",
+        "sourceLabel": "Fannie Mae Selling Guide: rental income from the subject property"
+      },
+      {
+        "title": "Do the lender’s calculation on a separate line",
+        "paragraphs": [
+          "Fannie Mae’s cited purchase rule starts with 75% of supported monthly gross rent, then subtracts the subject property’s principal, interest, taxes, insurance and association dues (PITIA), as applicable. With illustrative gross rent of $2,000 and PITIA of $1,350, the worksheet gives $1,500 less $1,350, or $150. That is an underwriting calculation, not cash you will necessarily receive.",
+          "The treatment of that positive $150 depends on eligibility. In the cited guidance, a borrower with less than 12 months of rental property management experience can generally use positive rental income for an offset only, not count the excess as additional qualifying income. Ask your lender which amount it will recognize for your file."
+        ],
+        "source": "https://selling-guide.fanniemae.com/sel/b3-3.8-02/rental-income-subject-property",
+        "sourceLabel": "Fannie Mae Selling Guide: purchase calculation and experience rules"
+      },
+      {
+        "title": "Build your actual owner budget independently",
+        "paragraphs": [
+          "Use your lease or market-rent assumption, then build a monthly budget for your expected collections, taxes, insurance, utilities you pay, management, repairs and reserves for replacements. Include debt service once, and test a vacancy month or an early repair. Bring both worksheets to your lender conversation so you can separate what the loan may qualify for from whether the property is worth buying."
+        ]
+      }
+    ],
+    "checklist": [
+      "Confirm the loan program and expected rental documentation.",
+      "Compare a transferred lease with appraisal-supported market rent.",
+      "Ask how your housing payment and experience affect qualification.",
+      "Run a separate operating budget and vacancy scenario."
+    ],
+    "caveat": "Illustrative numbers are not a loan quote or yield forecast. This example is for a long-term investment property purchase under the cited guide; refinances, short-term rentals and other loan programs can have different rules.",
+    "date": "2026-12-06",
+    "readTime": "2 min read"
+  },
+  {
+    "slug": "north-carolina-road-project-parcel-due-diligence",
+    "title": "Buying near a planned North Carolina road project? Check the parcel, not the pin",
+    "description": "Use the project number, dated drawings and parcel records to test what a future road project could change for a property.",
+    "category": "Local Planning",
+    "tags": [
+      "NCDOT",
+      "land",
+      "right of way",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Use the pin to find the project number",
+        "paragraphs": [
+          "When a road project appears near a home or infill parcel, do not decide from the distance between two pins. Open the North Carolina Department of Transportation (NCDOT) Projects Near Me entry. Save the project number, description, available map and contact details. NCDOT says the tool shows milestones for projects committed for funding in the current State Transportation Improvement Program and that the underlying data can change.",
+          "Write down what you actually saw: a proposed corridor, a funded milestone or a dated plan sheet. Those are different pieces of evidence. A regional map does not locate a future right-of-way boundary on your survey."
+        ],
+        "source": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-07-15-ncdot-launches-projects-near-me-online-tool.aspx",
+        "sourceLabel": "NCDOT: how Projects Near Me works"
+      },
+      {
+        "title": "Ask what the latest drawings show at your frontage",
+        "paragraphs": [
+          "Pull the parcel identification number, recorded plat or current survey, and the present driveway location. Ask the project contact for the latest plan relevant to that frontage and its date. Questions worth asking include whether a future acquisition, temporary construction easement, driveway relocation or median could change the way the lot works. If the plans are not developed enough to answer, record that gap instead of drawing your own boundary.",
+          "NCDOT describes right-of-way acquisition as a distinct step in building a road. A planned project, a design drawing and a recorded property interest are not interchangeable. Ask your surveyor and closing attorney to review what can actually be matched to the parcel."
+        ],
+        "source": "https://www.ncdot.gov/initiatives-policies/Transportation/how-road-gets-built/Pages/property-acquisition.aspx",
+        "sourceLabel": "NCDOT: property acquisition and right of way"
+      },
+      {
+        "title": "Underwrite the property that works now",
+        "paragraphs": [
+          "Keep future access, visibility or traffic benefits out of your base case until you can substantiate them. Separately test a slower schedule and a less convenient driveway. State explicitly which outcome would cause you to change the price, redesign the site, or walk away. The agency’s plan can change because of design, funding or acquisition delays; put a date on the information you used."
+        ],
+        "source": "https://www.ncdot.gov/initiatives-policies/Transportation/stip/Pages/frequently-asked-questions.aspx",
+        "sourceLabel": "NCDOT: program schedule changes"
+      }
+    ],
+    "checklist": [
+      "Save the project number, milestone dates and map revision.",
+      "Compare the latest drawing with a parcel survey or recorded plat.",
+      "Ask about acquisition, easements, driveway location and turning movements.",
+      "Price the current property and stress-test a different access outcome."
+    ],
+    "caveat": "A map check does not determine legal boundaries, acquisition, permits or compensation. Verify the parcel with the relevant agency and your own advisers.",
+    "date": "2026-12-06",
+    "readTime": "2 min read"
   }
 ]

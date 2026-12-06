@@ -80,3 +80,9 @@ Original conceptual illustrations drawn with vector shapes; no external assets o
 - temporary-mortgage-buydown-full-payment-north-carolina.svg
 - north-carolina-property-tax-appeal-evidence-packet.svg
 - charlotte-flip-resale-timeline-carry-stress-test.svg
+
+### December 6, 2026
+Original conceptual SVG diagrams drawn from text and geometric shapes, with no external assets or actual properties.
+- north-carolina-seller-possession-after-closing-handoff.svg
+- fannie-mae-investment-property-rent-qualification-north-carolina.svg
+- north-carolina-road-project-parcel-due-diligence.svg
