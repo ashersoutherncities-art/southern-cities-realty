@@ -329,5 +329,8 @@ export const blogImages: Record<string,BlogImage> = {
   },
   "north-carolina-seller-possession-after-closing-handoff": {"src": "/blog/north-carolina-seller-possession-after-closing-handoff.svg", "alt": "A timeline with separate closing and move-out markers for the seller’s handoff."},
   "fannie-mae-investment-property-rent-qualification-north-carolina": {"src": "/blog/fannie-mae-investment-property-rent-qualification-north-carolina.svg", "alt": "A two-column illustration contrasting a lender’s qualifying-rent worksheet with the owner’s operating budget."},
-  "north-carolina-road-project-parcel-due-diligence": {"src": "/blog/north-carolina-road-project-parcel-due-diligence.svg", "alt": "A conceptual road and parcel diagram showing a project pin away from the surveyed boundary."}
+  "north-carolina-road-project-parcel-due-diligence": {"src": "/blog/north-carolina-road-project-parcel-due-diligence.svg", "alt": "A conceptual road and parcel diagram showing a project pin away from the surveyed boundary."},
+  "rural-north-carolina-home-comps-thin-sales": {"src": "/blog/rural-north-carolina-home-comps-thin-sales.svg", "alt": "Conceptual comparison chart separating older local sales from newer sales farther away."},
+  "mortgage-payoff-good-through-date-north-carolina-selling": {"src": "/blog/mortgage-payoff-good-through-date-north-carolina-selling.svg", "alt": "Conceptual closing worksheet with separate boxes for balance, payoff quote and possible escrow refund."},
+  "north-carolina-military-orders-rental-lease-handoff": {"src": "/blog/north-carolina-military-orders-rental-lease-handoff.svg", "alt": "Conceptual lease timeline marking notice delivery, key return and the effective lease end separately."}
 }

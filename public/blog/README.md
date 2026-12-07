@@ -86,3 +86,9 @@ Original conceptual SVG diagrams drawn from text and geometric shapes, with no e
 - north-carolina-seller-possession-after-closing-handoff.svg
 - fannie-mae-investment-property-rent-qualification-north-carolina.svg
 - north-carolina-road-project-parcel-due-diligence.svg
+
+### December 7, 2026
+Original conceptual vector diagrams; no external assets or real properties depicted.
+- rural-north-carolina-home-comps-thin-sales.svg
+- mortgage-payoff-good-through-date-north-carolina-selling.svg
+- north-carolina-military-orders-rental-lease-handoff.svg

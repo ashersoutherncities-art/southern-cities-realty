@@ -5511,5 +5511,146 @@ export const articles:Article[] = [
     "caveat": "A map check does not determine legal boundaries, acquisition, permits or compensation. Verify the parcel with the relevant agency and your own advisers.",
     "date": "2026-12-06",
     "readTime": "2 min read"
+  },
+  {
+    "slug": "rural-north-carolina-home-comps-thin-sales",
+    "title": "Pricing a rural North Carolina home when nearby sales are scarce",
+    "description": "A practical way to compare older local sales with newer, more distant sales without hiding the uncertainty.",
+    "category": "Selling",
+    "date": "2026-12-07",
+    "readTime": "2 min read",
+    "tags": [
+      "rural homes",
+      "comparable sales",
+      "pricing",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Describe what a buyer would actually substitute",
+        "paragraphs": [
+          "Start with the property facts that are hard to replicate. Record usable acreage separately from total acreage, whether the driveway is shared, and what is documented about the well, septic system and outbuildings. A nearby subdivision house with public utilities may tell you less about demand than a similarly configured house in another community.",
+          "Ask which other properties a buyer with the same budget and intended use would seriously consider. A wider search should follow that answer rather than jumping to a town just because its sale prices look better."
+        ]
+      },
+      {
+        "title": "Test two search expansions separately",
+        "paragraphs": [
+          "Keep one set of older sales from the immediate area and a second set of more recent sales that take you farther afield. For each, write down what the sale can support and what it cannot. An older sale on the same road can help test whether buyers valued that setting; a recent distant sale might speak more to the house and land package than to that road.",
+          "Fannie Mae allows appraisers to use older or farther-away rural sales when appropriate, with reasoning. That is guidance for appraisals under its program, not a rule that every older or distant sale belongs in your broker’s pricing analysis."
+        ],
+        "source": "https://selling-guide.fanniemae.com/sel/b4-1.3-08/comparable-sales",
+        "sourceLabel": "Fannie Mae Selling Guide: Comparable Sales"
+      },
+      {
+        "title": "Say what would move the range",
+        "paragraphs": [
+          "Keep active and pending properties separate from completed sales; they can show competition or direction but do not establish achieved prices. If the two closed-sale sets imply different ranges, identify the unresolved difference rather than averaging the numbers. A recorded access agreement, verified septic capacity or a better matched closing may be more useful than adding several loosely related sales.",
+          "For a listing decision, write down your initial price range and the evidence you will revisit before the first pricing review. For a purchase, ask your broker to price the property as it stands, separately from the potential you hope to unlock."
+        ],
+        "source": "https://selling-guide.fanniemae.com/sel/b4-1.3-07/sales-comparison-approach-section-appraisal-report",
+        "sourceLabel": "Fannie Mae Selling Guide: Sales Comparison Approach"
+      }
+    ],
+    "checklist": [
+      "Describe usable acreage, legal access and utilities.",
+      "Keep older local and newer distant sales in separate sets.",
+      "Record why each sale belongs and what could change the range."
+    ],
+    "caveat": "This is a broker discussion framework, not an appraisal, survey, septic approval or guarantee of market value."
+  },
+  {
+    "slug": "mortgage-payoff-good-through-date-north-carolina-selling",
+    "title": "Selling a North Carolina home? Check the date on the mortgage payoff",
+    "description": "Reconcile the servicer’s dated payoff, a moved closing and any separate escrow refund before counting on your sale proceeds.",
+    "category": "Selling",
+    "date": "2026-12-07",
+    "readTime": "2 min read",
+    "tags": [
+      "mortgage payoff",
+      "closing",
+      "escrow",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Replace the dashboard balance with a dated quote",
+        "paragraphs": [
+          "The principal balance in your mortgage portal usually is not the amount needed to satisfy the loan. The payoff can include interest through the expected payoff date and other amounts the servicer identifies. Ask your North Carolina closing attorney what authorization is needed to request a written payoff and what date the quote should cover.",
+          "List debts secured by the property separately. A first mortgage statement does not tell the closing attorney whether a home equity line exists or whether the account must be closed at settlement. Flag any line of credit you can still draw on, as well as any old lien you believe was already paid."
+        ],
+        "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-payoff-amount-and-is-it-the-same-as-my-current-balance-en-205/",
+        "sourceLabel": "Consumer Financial Protection Bureau: Payoff amount versus balance"
+      },
+      {
+        "title": "Recheck the quote if the schedule slips",
+        "paragraphs": [
+          "If a Monday closing moves to Friday, tell the closing attorney immediately and ask whether the current payoff is valid through the date the servicer expects to receive funds. Do not add a few days of interest yourself and assume the math will clear the loan. A scheduled automatic payment or a recently posted payment can also change the amount the servicer quotes.",
+          "Ask who will refresh the statement, reconcile it against the settlement figures and track whether the servicer received the payoff. If an ordinary payment falls due while the sale is delayed, verify what to do with the servicer rather than assuming the sale suspends your payment obligation."
+        ]
+      },
+      {
+        "title": "Keep a possible escrow refund out of your closing budget",
+        "paragraphs": [
+          "A remaining escrow balance may be handled separately from seller proceeds. Ask how your servicer will handle it and confirm your forwarding address. Federal servicing rules generally call for remaining funds controlled by the servicer to be returned within 20 days, excluding weekends and legal public holidays, after full payoff, subject to applicable exceptions. Do not count on those funds to cover another purchase until timing is confirmed."
+        ],
+        "source": "https://www.consumerfinance.gov/rules-policy/regulations/1024/34/",
+        "sourceLabel": "Consumer Financial Protection Bureau: Treatment of escrow balances"
+      }
+    ],
+    "checklist": [
+      "List each mortgage, credit line and disputed or previously paid lien.",
+      "Ask whether the payoff remains valid through expected receipt of funds.",
+      "Confirm how any escrow balance will be handled."
+    ],
+    "caveat": "This is a closing checklist, not legal advice or a binding payoff. Review the specifics with your closing attorney and servicer."
+  },
+  {
+    "slug": "north-carolina-military-orders-rental-lease-handoff",
+    "title": "When military orders change a North Carolina lease: separate notice, rent and turnover",
+    "description": "A handoff checklist for tenants and rental owners when a move may qualify for military lease protections.",
+    "category": "Ownership",
+    "date": "2026-12-07",
+    "readTime": "2 min read",
+    "tags": [
+      "military relocation",
+      "rental lease",
+      "property management",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Identify which protection may apply",
+        "paragraphs": [
+          "A tenant’s military move can implicate the federal Servicemembers Civil Relief Act, North Carolina law or both. The paths are not identical. North Carolina’s G.S. 42-45 addresses specific circumstances involving military personnel and certain family or estate representatives. Do not use an ordinary lease-break worksheet or assume a clause in the lease settles which protection applies.",
+          "Start by identifying the qualifying event and asking a military legal assistance office or North Carolina attorney which rule applies. If you manage the property, record the request without asking for unrelated personal details or circulating military orders."
+        ],
+        "source": "https://www.ncleg.gov/enactedlegislation/statutes/html/bysection/chapter_42/gs_42-45.html",
+        "sourceLabel": "North Carolina General Statutes § 42-45"
+      },
+      {
+        "title": "Put the effective date in writing",
+        "paragraphs": [
+          "Under the federal rule for covered residential leases with monthly rent, the termination date typically falls 30 days after the next payment due date following delivery of qualifying notice. The federal provision sets out notice and military documentation requirements. North Carolina law can use a different calculation; do not start a single 30-day countdown without checking the applicable rule.",
+          "In one written record, distinguish delivery of notice, the expected physical move and the effective lease termination date. If the dates differ, get the rent calculation reviewed rather than treating a returned key as the answer."
+        ],
+        "source": "https://uscode.house.gov/us/usc/t50/s3955/",
+        "sourceLabel": "U.S. Code: Servicemembers Civil Relief Act lease termination"
+      },
+      {
+        "title": "Close out the property and the ledger separately",
+        "paragraphs": [
+          "Arrange the walkthrough, utility handoff, key return and forwarding address the same way you would for an orderly move. In the ledger, separate rent through the applicable date, any prepaid amounts and any ordinary property-condition issues. Under the federal protection, a qualifying termination cannot be charged an early termination fee; do not relabel it as an administrative fee. If there is a disputed charge, get advice before deducting it or sending it to collections."
+        ],
+        "source": "https://uscode.house.gov/us/usc/t50/s3955/",
+        "sourceLabel": "U.S. Code: Rent, charges and amounts paid in advance"
+      }
+    ],
+    "checklist": [
+      "Confirm which protection applies before calculating rent or fees.",
+      "Record notice receipt, move-out and effective termination dates separately.",
+      "Document the handoff and review each ledger entry on its own."
+    ],
+    "caveat": "This is general information, not a ruling on any lease or set of orders. Ask military legal assistance or a North Carolina attorney about your facts."
   }
 ]

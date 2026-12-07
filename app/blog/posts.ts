@@ -595,5 +595,6 @@ export const posts: Post[] = [{slug:'home-value-estimate-appraisal-inspection',t
       "right of way",
       "North Carolina"
     ]
-  }
+  },
+  ...[{"slug": "rural-north-carolina-home-comps-thin-sales", "title": "Pricing a rural North Carolina home when nearby sales are scarce", "description": "A practical way to compare older local sales with newer, more distant sales without hiding the uncertainty.", "category": "Selling", "date": "2026-12-07", "readTime": "2 min read", "tags": ["rural homes", "comparable sales", "pricing", "North Carolina"]}, {"slug": "mortgage-payoff-good-through-date-north-carolina-selling", "title": "Selling a North Carolina home? Check the date on the mortgage payoff", "description": "Reconcile the servicer’s dated payoff, a moved closing and any separate escrow refund before counting on your sale proceeds.", "category": "Selling", "date": "2026-12-07", "readTime": "2 min read", "tags": ["mortgage payoff", "closing", "escrow", "North Carolina"]}, {"slug": "north-carolina-military-orders-rental-lease-handoff", "title": "When military orders change a North Carolina lease: separate notice, rent and turnover", "description": "A handoff checklist for tenants and rental owners when a move may qualify for military lease protections.", "category": "Ownership", "date": "2026-12-07", "readTime": "2 min read", "tags": ["military relocation", "rental lease", "property management", "North Carolina"]}]
 ]
