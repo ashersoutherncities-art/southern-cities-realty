@@ -332,5 +332,17 @@ export const blogImages: Record<string,BlogImage> = {
   "north-carolina-road-project-parcel-due-diligence": {"src": "/blog/north-carolina-road-project-parcel-due-diligence.svg", "alt": "A conceptual road and parcel diagram showing a project pin away from the surveyed boundary."},
   "rural-north-carolina-home-comps-thin-sales": {"src": "/blog/rural-north-carolina-home-comps-thin-sales.svg", "alt": "Conceptual comparison chart separating older local sales from newer sales farther away."},
   "mortgage-payoff-good-through-date-north-carolina-selling": {"src": "/blog/mortgage-payoff-good-through-date-north-carolina-selling.svg", "alt": "Conceptual closing worksheet with separate boxes for balance, payoff quote and possible escrow refund."},
-  "north-carolina-military-orders-rental-lease-handoff": {"src": "/blog/north-carolina-military-orders-rental-lease-handoff.svg", "alt": "Conceptual lease timeline marking notice delivery, key return and the effective lease end separately."}
+  "north-carolina-military-orders-rental-lease-handoff": {"src": "/blog/north-carolina-military-orders-rental-lease-handoff.svg", "alt": "Conceptual lease timeline marking notice delivery, key return and the effective lease end separately."},
+  "north-carolina-condo-special-assessment-critical-repair-buyers": {
+    "src": "/blog/north-carolina-condo-special-assessment-critical-repair-buyers.svg",
+    "alt": "Illustrated condo building beside distinct repair-progress and installment-timing panels."
+  },
+  "charlotte-minimum-housing-code-open-case-rental-purchase": {
+    "src": "/blog/charlotte-minimum-housing-code-open-case-rental-purchase.svg",
+    "alt": "An illustrated timeline from housing-code findings to repairs, reinspection and a projected rent start."
+  },
+  "north-carolina-home-sale-spouse-signature-deed-review": {
+    "src": "/blog/north-carolina-home-sale-spouse-signature-deed-review.svg",
+    "alt": "Three illustrated document folders for the listing agreement, sale contract and deed, with separate signature lines."
+  }
 }

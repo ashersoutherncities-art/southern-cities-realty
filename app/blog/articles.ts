@@ -5652,5 +5652,146 @@ export const articles:Article[] = [
       "Document the handoff and review each ledger entry on its own."
     ],
     "caveat": "This is general information, not a ruling on any lease or set of orders. Ask military legal assistance or a North Carolina attorney about your facts."
+  },
+  {
+    "slug": "north-carolina-condo-special-assessment-critical-repair-buyers",
+    "title": "Buying a condo with a special assessment? Follow the repair, not just the bill",
+    "description": "Check what the assessment funds, who pays the installments, and what the lender needs before you commit to a North Carolina condo.",
+    "category": "Buying",
+    "tags": [
+      "condominium",
+      "special assessments",
+      "project review",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Find out what the money is actually for",
+        "paragraphs": [
+          "Two condos can have the same special assessment and very different risks. One association might be paying for a planned roof replacement; another might be responding to an engineer’s warning about a parking deck. Knowing the amount due on your unit doesn’t tell you whether the repair is routine, whether it has started, or whether the building is eligible for your loan.",
+          "Ask for the board notice or resolution, the latest meeting minutes discussing the work, the scope of the underlying report, and the current schedule. Separate what is being discussed, what has been approved, what is funded, and what is complete. The notice showing when payments start is not proof that construction has finished."
+        ],
+        "source": "https://library.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47C/GS_47C-3-115.html",
+        "sourceLabel": "North Carolina General Assembly: Condominium common-expense assessments"
+      },
+      {
+        "title": "Get the project answer from the lender",
+        "paragraphs": [
+          "Fannie Mae’s project rules require lenders to review the purpose, approval and status of current or planned special assessments, the original and remaining amount, and the expected payoff date. Under that guide, an assessment tied to a critical repair that has not been corrected makes the project ineligible. An assessment does not, by itself, establish that a repair is critical.",
+          "Send the documents to the lender reviewing your specific condo and loan. Ask what evidence would resolve an open review, such as a completed inspection or a professional’s confirmation that the repair is finished. A borrower preapproval, a seller’s promise to pay, and a lender’s project determination answer three different questions."
+        ],
+        "source": "https://selling-guide.fanniemae.com/sel/b4-2.1-03/ineligible-projects",
+        "sourceLabel": "Fannie Mae Selling Guide: Critical repairs and special assessments"
+      },
+      {
+        "title": "Put the unit balance and the work on separate timelines",
+        "paragraphs": [
+          "Get a dated unit ledger and write down the amount already paid, every remaining installment, and each due date. Ask your agent and closing attorney to confirm in writing who pays each installment under your agreement. Then build a separate timeline for repair progress, access restrictions and any costs not covered by the current assessment.",
+          "If the unit balance is clear but the building-level review is not, do not treat the issue as resolved. Ask your team to identify the exact missing document and the date by which it must be reviewed under your contract."
+        ]
+      }
+    ],
+    "checklist": [
+      "Obtain the assessment notice, unit ledger and current repair status.",
+      "Ask the lender for the project decision for your loan.",
+      "Confirm who pays each installment in writing before closing."
+    ],
+    "caveat": "This is a due diligence guide, not an eligibility decision or legal opinion. Ask your lender and North Carolina closing attorney to review the specific project and contract.",
+    "date": "2026-12-08",
+    "readTime": "2 min read"
+  },
+  {
+    "slug": "charlotte-minimum-housing-code-open-case-rental-purchase",
+    "title": "Buying a Charlotte rental? Budget for an open housing-code case before counting the rent",
+    "description": "Separate the city’s case, the repair scope and the rent-start date when evaluating a Charlotte rental acquisition.",
+    "category": "Investing",
+    "tags": [
+      "Charlotte",
+      "rental property",
+      "housing code",
+      "rehab underwriting"
+    ],
+    "sections": [
+      {
+        "title": "Identify which agency handles the address",
+        "paragraphs": [
+          "Start with the parcel and the actual jurisdiction, not just a Charlotte mailing address. For properties within the city, Charlotte’s Minimum Housing Code covers baseline housing conditions. The City distinguishes housing-code concerns from other property issues, so ask whether you are looking at a housing case, a zoning matter or another type of enforcement.",
+          "If the seller says the case is closed, ask for the dated closure record and match it to the address and case number. If the case is open, request the latest inspection findings, any formal order or deadline, and the stated next step. No visible case is not the same as a passed inspection or proof that no defect exists."
+        ],
+        "source": "https://www.charlottenc.gov/Streets-and-Neighborhoods/Code-Enforcement/Minimum-Housing-Code",
+        "sourceLabel": "City of Charlotte: Minimum Housing Code"
+      },
+      {
+        "title": "Turn the findings into tasks a contractor can price",
+        "paragraphs": [
+          "Create one row per finding: location, observed condition, proposed repair, who will do it, whether permits or reinspection are needed, and what will prove completion. A line that just says “repair bathroom” won’t tell you whether the estimate includes fixing the leak, replacing damaged materials or restoring ventilation.",
+          "North Carolina law puts duties on residential landlords, including keeping premises fit and habitable. A tenant’s acceptance of a condition generally does not release those duties. If someone already lives there, have your attorney and property manager review access, communication and repair timing instead of assuming you can treat the unit like a vacant rehab."
+        ],
+        "source": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-42.html",
+        "sourceLabel": "North Carolina General Assembly: Landlord duties under G.S. 42-42"
+      },
+      {
+        "title": "Move the rent-start date before you adjust the price",
+        "paragraphs": [
+          "Run a base schedule and a delay schedule. Include time to scope and price the repairs, obtain any needed approvals, complete work, and get whatever follow-up the City requires. For a vacant unit, do not start projected rent at closing if the property won’t be ready to lease. Add the carry costs and reserve for unresolved scope separately from the contractor’s quote.",
+          "Before making a decision, identify the one item that could change the purchase most: an unclear order, an occupied unit that limits access, or a repair without a confirmed scope. Make that item a due diligence priority rather than hiding it in a generic contingency."
+        ]
+      }
+    ],
+    "checklist": [
+      "Confirm city jurisdiction and obtain the latest dated case record.",
+      "Price each finding and verify the permit and reinspection path.",
+      "Recalculate carry costs and rent timing before setting your price."
+    ],
+    "caveat": "This is an underwriting framework, not a code determination or legal advice. Confirm requirements for the specific address with the City and appropriate professionals.",
+    "date": "2026-12-08",
+    "readTime": "2 min read"
+  },
+  {
+    "slug": "north-carolina-home-sale-spouse-signature-deed-review",
+    "title": "Selling a North Carolina home? Find out who must sign before you list",
+    "description": "Give your closing attorney the deed and any changes in ownership early so a missing signature does not hold up your sale.",
+    "category": "Selling",
+    "tags": [
+      "deed",
+      "seller preparation",
+      "title",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Use the recorded deed as the starting point",
+        "paragraphs": [
+          "The person making the mortgage payment is not necessarily the only person who can sell the home. Start with the recorded deed, not the tax website, the loan portal or the name printed on a utility bill. Give the closing attorney the deed’s book and page and any later instruments you know about. Ask counsel to confirm current ownership and to tell your broker who needs to sign which documents.",
+          "Treat the listing agreement, the sale contract, and the deed as separate documents for this review. What you want back from counsel is practical: a list of required signers, the documents each person must sign, and anything that needs to be resolved before a date can be promised."
+        ],
+        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-56.html",
+        "sourceLabel": "North Carolina General Assembly: Creation of tenancy by the entirety"
+      },
+      {
+        "title": "Flag marriage and divorce history to counsel, not to the listing page",
+        "paragraphs": [
+          "For property held as tenants by the entirety, North Carolina generally requires the other spouse’s written joinder for a sale or conveyance, subject to statutory exceptions. That is a rule for a particular form of ownership, not a blanket answer for every married seller. If the deed names one spouse, tell the attorney so they can determine whether any separate marital rights or signatures need attention.",
+          "North Carolina law also provides that an absolute divorce converts property held as tenants by the entirety into a tenancy in common. Do not assume a separation, divorce or payment arrangement has put title in one person’s name. Privately share any decree, property agreement, recorded transfer or other relevant document with the attorney and ask what still needs to be confirmed."
+        ],
+        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_41/Article_5.html",
+        "sourceLabel": "North Carolina General Assembly: Tenancy by the entirety, including G.S. 41-58 and 41-63"
+      },
+      {
+        "title": "Resolve the signing plan before it drives the closing date",
+        "paragraphs": [
+          "If a signer is out of town, difficult to reach or expects someone else to sign, flag it early. Ask the closing attorney what signing options are acceptable, what evidence they need, and how long their review will take. Do not assume an old power of attorney or an electronic signature works for the deed.",
+          "Keep a short private checklist: confirmed signer, contact, signing method, document needed, and the date counsel expects it. If one line is unresolved, tell your broker so they can handle scheduling without circulating sensitive family documents."
+        ]
+      }
+    ],
+    "checklist": [
+      "Gather the recorded deed and any later changes to ownership.",
+      "Ask counsel who signs the listing, contract and deed.",
+      "Confirm acceptable signing arrangements before promising settlement."
+    ],
+    "caveat": "This is general seller preparation, not a title opinion or legal advice. Let a North Carolina closing attorney determine who must sign and what documents are acceptable.",
+    "date": "2026-12-08",
+    "readTime": "2 min read"
   }
 ]

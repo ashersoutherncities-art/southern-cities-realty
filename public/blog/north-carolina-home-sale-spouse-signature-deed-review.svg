@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="art-title">
+<title id="art-title">Three illustrated document folders for the listing agreement, sale contract and deed, with separate signature lines.</title>
+<rect width="1200" height="630" fill="#252c46"/>
+<g font-family="Arial, sans-serif">
+<text x="88" y="83" fill="#bdb5fc" font-size="22" font-weight="700" letter-spacing="3">NORTH CAROLINA SELLER PREPARATION</text>
+<text x="88" y="146" fill="#f0edfb" font-size="48" font-weight="700">Who signs what?</text>
+<g stroke="#bdb5fc" stroke-width="3" fill="#343c60">
+<path d="M101 242h92l32 29h158v231H101z"/><path d="M459 219h92l32 29h158v254H459z"/><path d="M817 242h92l32 29h158v231H817z"/>
+</g>
+<g fill="#f0edfb" font-size="25" text-anchor="middle"><text x="242" y="335">LISTING</text><text x="600" y="315">CONTRACT</text><text x="958" y="335">DEED</text></g>
+<g stroke="#bdb5fc" stroke-width="4" stroke-linecap="round"><path d="M145 365h194m-194 31h194m164-51h194m-194 31h194m164-11h194m-194 31h194"/></g>
+<path d="M157 461c40-62 5 17 46-8s41 8 72-17m247 23c35-66 11 12 51-10s36 9 72-12m240 22c33-49 8 11 48-10s38 8 74-9" stroke="#edb895" fill="none" stroke-linecap="round" stroke-width="6"/>
+<path d="M88 550h1024" stroke="#bdb5fc" stroke-width="2" opacity=".5"/>
+<text x="88" y="586" fill="#f0edfb" font-size="18" letter-spacing="2">SOUTHERN CITIES REALTY / FIELD NOTES</text>
+</g>
+</svg>

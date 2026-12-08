@@ -92,3 +92,9 @@ Original conceptual vector diagrams; no external assets or real properties depic
 - rural-north-carolina-home-comps-thin-sales.svg
 - mortgage-payoff-good-through-date-north-carolina-selling.svg
 - north-carolina-military-orders-rental-lease-handoff.svg
+
+### December 8, 2026
+Original conceptual vector illustrations; no external assets or actual properties depicted.
+- north-carolina-condo-special-assessment-critical-repair-buyers.svg
+- charlotte-minimum-housing-code-open-case-rental-purchase.svg
+- north-carolina-home-sale-spouse-signature-deed-review.svg

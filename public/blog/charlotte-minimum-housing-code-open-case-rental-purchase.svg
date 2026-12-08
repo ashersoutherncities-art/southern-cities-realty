@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="art-title">
+<title id="art-title">An illustrated timeline from housing-code findings to repairs, reinspection and a projected rent start.</title>
+<rect width="1200" height="630" fill="#2c2635"/>
+<g font-family="Arial, sans-serif">
+<text x="88" y="83" fill="#ffbb83" font-size="22" font-weight="700" letter-spacing="3">CHARLOTTE RENTAL UNDERWRITING</text>
+<text x="88" y="146" fill="#fff0e3" font-size="48" font-weight="700">The open-case timeline</text>
+<rect x="87" y="220" width="1029" height="274" rx="25" fill="#493849" stroke="#956f86" stroke-width="3"/>
+<path d="M182 354h835" stroke="#fff0e3" stroke-width="7" stroke-dasharray="12 10"/>
+<circle cx="202" cy="354" r="41" fill="#ffbb83"/><circle cx="461" cy="354" r="41" fill="#ffbb83"/><circle cx="729" cy="354" r="41" fill="#ffbb83"/><circle cx="989" cy="354" r="41" fill="#ffbb83"/>
+<path d="M188 342h28m-28 11h20m-20 11h26m234 8l27-27m-29 1l29 29m239-31l13 14 24-32m223 28h31m-15-15v31" fill="none" stroke="#2c2635" stroke-width="5" stroke-linecap="round"/>
+<g fill="#fff0e3" font-size="19" text-anchor="middle"><text x="202" y="435">CASE FINDINGS</text><text x="461" y="435">REPAIR SCOPE</text><text x="729" y="435">FOLLOW-UP</text><text x="989" y="435">RENT START</text></g>
+<path d="M88 550h1024" stroke="#ffbb83" stroke-width="2" opacity=".5"/>
+<text x="88" y="586" fill="#fff0e3" font-size="18" letter-spacing="2">SOUTHERN CITIES REALTY / FIELD NOTES</text>
+</g>
+</svg>

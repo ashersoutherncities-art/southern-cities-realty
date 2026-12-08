@@ -596,5 +596,47 @@ export const posts: Post[] = [{slug:'home-value-estimate-appraisal-inspection',t
       "North Carolina"
     ]
   },
-  ...[{"slug": "rural-north-carolina-home-comps-thin-sales", "title": "Pricing a rural North Carolina home when nearby sales are scarce", "description": "A practical way to compare older local sales with newer, more distant sales without hiding the uncertainty.", "category": "Selling", "date": "2026-12-07", "readTime": "2 min read", "tags": ["rural homes", "comparable sales", "pricing", "North Carolina"]}, {"slug": "mortgage-payoff-good-through-date-north-carolina-selling", "title": "Selling a North Carolina home? Check the date on the mortgage payoff", "description": "Reconcile the servicer’s dated payoff, a moved closing and any separate escrow refund before counting on your sale proceeds.", "category": "Selling", "date": "2026-12-07", "readTime": "2 min read", "tags": ["mortgage payoff", "closing", "escrow", "North Carolina"]}, {"slug": "north-carolina-military-orders-rental-lease-handoff", "title": "When military orders change a North Carolina lease: separate notice, rent and turnover", "description": "A handoff checklist for tenants and rental owners when a move may qualify for military lease protections.", "category": "Ownership", "date": "2026-12-07", "readTime": "2 min read", "tags": ["military relocation", "rental lease", "property management", "North Carolina"]}]
+  ...[{"slug": "rural-north-carolina-home-comps-thin-sales", "title": "Pricing a rural North Carolina home when nearby sales are scarce", "description": "A practical way to compare older local sales with newer, more distant sales without hiding the uncertainty.", "category": "Selling", "date": "2026-12-07", "readTime": "2 min read", "tags": ["rural homes", "comparable sales", "pricing", "North Carolina"]}, {"slug": "mortgage-payoff-good-through-date-north-carolina-selling", "title": "Selling a North Carolina home? Check the date on the mortgage payoff", "description": "Reconcile the servicer’s dated payoff, a moved closing and any separate escrow refund before counting on your sale proceeds.", "category": "Selling", "date": "2026-12-07", "readTime": "2 min read", "tags": ["mortgage payoff", "closing", "escrow", "North Carolina"]}, {"slug": "north-carolina-military-orders-rental-lease-handoff", "title": "When military orders change a North Carolina lease: separate notice, rent and turnover", "description": "A handoff checklist for tenants and rental owners when a move may qualify for military lease protections.", "category": "Ownership", "date": "2026-12-07", "readTime": "2 min read", "tags": ["military relocation", "rental lease", "property management", "North Carolina"]}],
+  {
+    "slug": "north-carolina-condo-special-assessment-critical-repair-buyers",
+    "title": "Buying a condo with a special assessment? Follow the repair, not just the bill",
+    "description": "Check what the assessment funds, who pays the installments, and what the lender needs before you commit to a North Carolina condo.",
+    "category": "Buying",
+    "date": "2026-12-08",
+    "readTime": "2 min read",
+    "tags": [
+      "condominium",
+      "special assessments",
+      "project review",
+      "North Carolina"
+    ]
+  },
+  {
+    "slug": "charlotte-minimum-housing-code-open-case-rental-purchase",
+    "title": "Buying a Charlotte rental? Budget for an open housing-code case before counting the rent",
+    "description": "Separate the city’s case, the repair scope and the rent-start date when evaluating a Charlotte rental acquisition.",
+    "category": "Investing",
+    "date": "2026-12-08",
+    "readTime": "2 min read",
+    "tags": [
+      "Charlotte",
+      "rental property",
+      "housing code",
+      "rehab underwriting"
+    ]
+  },
+  {
+    "slug": "north-carolina-home-sale-spouse-signature-deed-review",
+    "title": "Selling a North Carolina home? Find out who must sign before you list",
+    "description": "Give your closing attorney the deed and any changes in ownership early so a missing signature does not hold up your sale.",
+    "category": "Selling",
+    "date": "2026-12-08",
+    "readTime": "2 min read",
+    "tags": [
+      "deed",
+      "seller preparation",
+      "title",
+      "North Carolina"
+    ]
+  }
 ]
