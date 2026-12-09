@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Illustrated repair worksheet beside separate cards for cosmetic and structural work.">
+<rect width="1200" height="630" fill="#f4dfce"/>
+<path d="M0 525C237 468 367 624 588 553S1038 472 1200 517v113H0z" fill="#973c23" opacity=".09"/>
+<text x="76" y="89" fill="#973c23" font-family="Arial,sans-serif" font-size="21" letter-spacing="3" font-weight="700">SOUTHERN CITIES REALTY</text>
+<text x="75" y="160" fill="#142735" font-family="Georgia,serif" font-size="58" font-weight="700">Repair scope first</text>
+<rect x="76" y="215" width="444" height="328" rx="24" fill="#fff" opacity=".86"/>
+<g transform="translate(129 230)"><path d="M58 158l104-90 104 90v123H58z" fill="#f9e4cb"/><path d="M52 159l110-96 110 96M82 142v140h160V142" fill="none" stroke="#713b2c" stroke-width="10" stroke-linejoin="round"/><path d="M108 259l105-75m-85-21l64 90" stroke="#dd7c53" stroke-width="9"/><circle cx="160" cy="212" r="11" fill="#713b2c"/></g>
+<g font-family="Arial,sans-serif" fill="#973c23" font-size="26" font-weight="700" letter-spacing="1">
+<rect x="570" y="238" width="551" height="121" rx="18" fill="#fff" opacity=".9"/><path d="M609 298l14 14 25-31" fill="none" stroke="#973c23" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="677" y="309">SURFACE WORK</text>
+<rect x="570" y="388" width="551" height="121" rx="18" fill="#fff" opacity=".9"/><path d="M609 448l14 14 25-31" fill="none" stroke="#973c23" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="677" y="459">STRUCTURAL WORK</text></g></svg>

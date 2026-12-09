@@ -344,5 +344,17 @@ export const blogImages: Record<string,BlogImage> = {
   "north-carolina-home-sale-spouse-signature-deed-review": {
     "src": "/blog/north-carolina-home-sale-spouse-signature-deed-review.svg",
     "alt": "Three illustrated document folders for the listing agreement, sale contract and deed, with separate signature lines."
+  },
+  "fha-203k-renovation-loan-repair-scope-north-carolina": {
+    "src": "/blog/fha-203k-renovation-loan-repair-scope-north-carolina.svg",
+    "alt": "Illustrated repair worksheet beside separate cards for cosmetic and structural work."
+  },
+  "north-carolina-coastal-home-wind-hail-deductible": {
+    "src": "/blog/north-carolina-coastal-home-wind-hail-deductible.svg",
+    "alt": "Illustrated insurance worksheet beside a roof under wind and a percentage deductible card."
+  },
+  "charlotte-annexation-pending-parcel-buyer-checklist": {
+    "src": "/blog/charlotte-annexation-pending-parcel-buyer-checklist.svg",
+    "alt": "Illustrated parcel map with a proposed city boundary beside a dated ordinance."
   }
 }

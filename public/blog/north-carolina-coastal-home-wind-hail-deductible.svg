@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Illustrated insurance worksheet beside a roof under wind and a percentage deductible card.">
+<rect width="1200" height="630" fill="#e7f0f2"/>
+<path d="M0 525C237 468 367 624 588 553S1038 472 1200 517v113H0z" fill="#00596c" opacity=".09"/>
+<text x="76" y="89" fill="#00596c" font-family="Arial,sans-serif" font-size="21" letter-spacing="3" font-weight="700">SOUTHERN CITIES REALTY</text>
+<text x="75" y="160" fill="#142735" font-family="Georgia,serif" font-size="58" font-weight="700">Wind deductible</text>
+<rect x="76" y="215" width="444" height="328" rx="24" fill="#fff" opacity=".86"/>
+<g transform="translate(129 230)"><path d="M46 188l106-83 101 83v93H46z" fill="#d6e9ed"/><path d="M38 188l114-88 111 88M72 168v114h150V166" fill="none" stroke="#184956" stroke-width="10" stroke-linejoin="round"/><path d="M279 104c52 0 52-36 22-38-15-1-24 9-24 21m24 53c55 0 55 35 27 35-12 0-21-7-22-15m-155-92h116" fill="none" stroke="#238597" stroke-width="8" stroke-linecap="round"/></g>
+<g font-family="Arial,sans-serif" fill="#00596c" font-size="26" font-weight="700" letter-spacing="1">
+<rect x="570" y="238" width="551" height="121" rx="18" fill="#fff" opacity=".9"/><path d="M609 298l14 14 25-31" fill="none" stroke="#00596c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="677" y="309">READ THE TRIGGER</text>
+<rect x="570" y="388" width="551" height="121" rx="18" fill="#fff" opacity=".9"/><path d="M609 448l14 14 25-31" fill="none" stroke="#00596c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="677" y="459">DO THE MATH</text></g></svg>

@@ -638,5 +638,8 @@ export const posts: Post[] = [{slug:'home-value-estimate-appraisal-inspection',t
       "title",
       "North Carolina"
     ]
-  }
+  },
+  {"slug": "fha-203k-renovation-loan-repair-scope-north-carolina", "title": "Buying a fixer-upper with an FHA 203(k) loan? Sort the repairs before you bid", "description": "Use the repair scope, lender milestones and contractor payment terms to decide whether renovation financing fits a North Carolina purchase.", "category": "Financing", "tags": ["FHA 203(k)", "renovation financing", "fixer-upper", "North Carolina"], "date": "2026-12-09", "readTime": "2 min read"},
+  {"slug": "north-carolina-coastal-home-wind-hail-deductible", "title": "Buying near the North Carolina coast? Convert the wind deductible to dollars", "description": "Compare wind and hail coverage, policy triggers, and the cash you might need after a covered loss before you pick a quote.", "category": "Buying", "tags": ["wind insurance", "hail", "deductible", "coastal North Carolina"], "date": "2026-12-09", "readTime": "2 min read"},
+  {"slug": "charlotte-annexation-pending-parcel-buyer-checklist", "title": "Buying land near Charlotte’s city line? Find out whether annexation is final", "description": "Use the parcel number, adopted ordinance and effective date to separate a Charlotte annexation petition from a decision your land budget can rely on.", "category": "Local Planning", "tags": ["Charlotte", "annexation", "land acquisition", "development approvals"], "date": "2026-12-09", "readTime": "2 min read"}
 ]

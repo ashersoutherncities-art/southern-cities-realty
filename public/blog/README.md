@@ -98,3 +98,9 @@ Original conceptual vector illustrations; no external assets or actual propertie
 - north-carolina-condo-special-assessment-critical-repair-buyers.svg
 - charlotte-minimum-housing-code-open-case-rental-purchase.svg
 - north-carolina-home-sale-spouse-signature-deed-review.svg
+
+### December 9, 2026
+Original conceptual editorial SVG illustrations drawn from geometric shapes; no third-party assets or actual properties.
+- fha-203k-renovation-loan-repair-scope-north-carolina.svg
+- north-carolina-coastal-home-wind-hail-deductible.svg
+- charlotte-annexation-pending-parcel-buyer-checklist.svg
