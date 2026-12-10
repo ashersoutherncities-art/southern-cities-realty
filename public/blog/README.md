@@ -104,3 +104,6 @@ Original conceptual editorial SVG illustrations drawn from geometric shapes; no 
 - fha-203k-renovation-loan-repair-scope-north-carolina.svg
 - north-carolina-coastal-home-wind-hail-deductible.svg
 - charlotte-annexation-pending-parcel-buyer-checklist.svg
+
+### December 10, 2026
+Original editorial SVG illustrations for the lease transfer, state permit budget, and floodplain threshold guides. No external assets or depiction of an actual property.

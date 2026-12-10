@@ -356,5 +356,8 @@ export const blogImages: Record<string,BlogImage> = {
   "charlotte-annexation-pending-parcel-buyer-checklist": {
     "src": "/blog/charlotte-annexation-pending-parcel-buyer-checklist.svg",
     "alt": "Illustrated parcel map with a proposed city boundary beside a dated ordinance."
-  }
+  },
+  "charlotte-residential-lease-takeover-release-checklist": {"src": "/blog/charlotte-residential-lease-takeover-release-checklist.svg", "alt": "Two keys exchanging hands next to a calendar, illustrating a lease takeover."},
+  "north-carolina-2027-state-building-permit-fee-budget": {"src": "/blog/north-carolina-2027-state-building-permit-fee-budget.svg", "alt": "A permit clipboard and construction hard hat illustrating permit budgeting."},
+  "charlotte-floodplain-renovation-substantial-improvement-budget": {"src": "/blog/charlotte-floodplain-renovation-substantial-improvement-budget.svg", "alt": "A house above water lines beside a construction budget, illustrating floodplain renovation review."}
 }
