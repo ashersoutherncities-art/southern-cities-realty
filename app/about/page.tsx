@@ -20,7 +20,7 @@ const dariusBio = [
 ]
 
 const madisonBio = [
-  'Madison Moore is a licensed North Carolina real estate agent with Southern Cities Realty, where she is committed to helping buyers, sellers, and investors navigate every step of the real estate journey with confidence.',
+  'Madison Moore is a REALTOR® and licensed North Carolina real estate broker with Southern Cities Realty, where she is committed to helping buyers, sellers, and investors navigate every step of the real estate journey with confidence.',
   'A North Carolina native and Charlotte resident, Madison graduated cum laude from North Carolina State University with a bachelor’s degree in Economics and a minor in Sociology. She later earned her MBA from the University of North Carolina at Charlotte, further strengthening her business and financial expertise.',
   'In addition to her real estate career, Madison has more than three years of experience in commercial underwriting, following seven months in the banking industry after graduating from NC State. She specializes in evaluating financial risk, analyzing complex transactions, and helping clients make informed decisions. Her background has equipped her with strong analytical, negotiation, and problem-solving skills that she now brings to every real estate transaction.',
   'Whether you’re purchasing your first home, selling your current property, investing, or relocating to the Charlotte area, Madison is committed to providing personalized guidance, clear communication, and a seamless experience from start to finish. She believes every client deserves an advocate who is knowledgeable, responsive, and genuinely invested in helping them achieve their goals.',
@@ -60,7 +60,7 @@ const brokers: Broker[] = [
   },
   {
     name: 'Madison Moore',
-    role: 'Real Estate Broker',
+    role: 'Real Estate Broker · REALTOR®',
     license: 'NC Real Estate License #366705',
     email: 'madison@southerncitiesrealty.com',
     phone: '(828) 291-5653',
