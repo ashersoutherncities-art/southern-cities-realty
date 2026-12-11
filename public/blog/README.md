@@ -107,3 +107,9 @@ Original conceptual editorial SVG illustrations drawn from geometric shapes; no 
 
 ### December 10, 2026
 Original editorial SVG illustrations for the lease transfer, state permit budget, and floodplain threshold guides. No external assets or depiction of an actual property.
+
+### December 11, 2026
+Original editorial SVG diagrams. No third-party assets or actual properties depicted.
+- north-carolina-rental-purchase-financed-property-reserves.svg
+- charlotte-conditional-zoning-approved-site-plan-before-buying.svg
+- north-carolina-home-insurance-claims-history-before-buying.svg

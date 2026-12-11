@@ -359,5 +359,8 @@ export const blogImages: Record<string,BlogImage> = {
   },
   "charlotte-residential-lease-takeover-release-checklist": {"src": "/blog/charlotte-residential-lease-takeover-release-checklist.svg", "alt": "Two keys exchanging hands next to a calendar, illustrating a lease takeover."},
   "north-carolina-2027-state-building-permit-fee-budget": {"src": "/blog/north-carolina-2027-state-building-permit-fee-budget.svg", "alt": "A permit clipboard and construction hard hat illustrating permit budgeting."},
-  "charlotte-floodplain-renovation-substantial-improvement-budget": {"src": "/blog/charlotte-floodplain-renovation-substantial-improvement-budget.svg", "alt": "A house above water lines beside a construction budget, illustrating floodplain renovation review."}
+  "charlotte-floodplain-renovation-substantial-improvement-budget": {"src": "/blog/charlotte-floodplain-renovation-substantial-improvement-budget.svg", "alt": "A house above water lines beside a construction budget, illustrating floodplain renovation review."},
+  "north-carolina-rental-purchase-financed-property-reserves": {"src": "/blog/north-carolina-rental-purchase-financed-property-reserves.svg", "alt": "A set of small property outlines next to a reserve worksheet, illustrating two separate calculations."},
+  "charlotte-conditional-zoning-approved-site-plan-before-buying": {"src": "/blog/charlotte-conditional-zoning-approved-site-plan-before-buying.svg", "alt": "Two illustrated parcel plans with different building outlines, representing a comparison of approved and proposed designs."},
+  "north-carolina-home-insurance-claims-history-before-buying": {"src": "/blog/north-carolina-home-insurance-claims-history-before-buying.svg", "alt": "A roof outline with a rain drop beside two checkmarked documents, representing repair records and an insurance quote."}
 }
