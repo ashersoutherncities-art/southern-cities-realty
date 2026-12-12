@@ -476,7 +476,7 @@ export const HOME_HTML = `<div id="scr">
   <div class="mobmenu" onclick="this.classList.remove('open')"><div class="mobmenu-panel" onclick="event.stopPropagation()"><button class="mobmenu-close" aria-label="Close menu" onclick="document.querySelector('.mobmenu').classList.remove('open')">✕</button><a href="/">Home</a><a href="/listings">Buy</a><a href="#sell" onclick="document.querySelector('.mobmenu').classList.remove('open')">Sell</a><a href="/investors">Investors</a><a href="/neighborhoods">Areas We Serve</a><a href="/about">About</a><a href="/contact">Contact</a><a class="btn btn-orange" href="/listings">Search homes</a></div></div>
 
   <!-- ================= HOME ================= -->
-  <main class="page" data-page="home">
+  <section class="page" data-page="home">
   <section class="hero">
     <div class="hero-blob"></div>
     <div class="hero-in">
@@ -724,10 +724,10 @@ export const HOME_HTML = `<div id="scr">
       <p>Buying, selling, or just weighing your options. Let's talk. No pressure, no obligation.</p>
       <a class="btn btn-orange" href="#contact">Let's talk</a></div>
   </section>
-  </main>
+  </section>
 
   <!-- ================= LISTINGS / BUY ================= -->
-  <main class="page" data-page="listings" hidden>
+  <section class="page" data-page="listings" hidden>
   <div class="phead"><span class="eyebrow">Buy a home</span>
     <h1>Buy a home in Charlotte &amp; across the Carolinas</h1>
     <p>Live MLS search is coming soon. In the meantime, get to know the areas we serve with honest local guides &mdash; then tell us exactly what you're after and we'll bring you matches, on the market and off.</p></div>
@@ -739,10 +739,10 @@ export const HOME_HTML = `<div id="scr">
       <p>Tell us your must-haves and budget, we'll send homes that fit before they hit everyone's inbox.</p>
       <a class="btn btn-orange" href="#contact">Set up my search</a></div>
   </section>
-  </main>
+  </section>
 
   <!-- ================= SELL ================= -->
-  <main class="page" data-page="sell" hidden>
+  <section class="page" data-page="sell" hidden>
   <div class="phead"><span class="eyebrow">Sell your home</span>
     <h1>What's your home worth today?</h1>
     <p>Get a real estimate from a broker who prices with actual market and resale numbers, then a plan to sell for the most, with the least stress.</p></div>
@@ -775,10 +775,10 @@ export const HOME_HTML = `<div id="scr">
   <section class="sec sec-cream2"><div class="finalcta reveal"><h2>Thinking about selling?</h2>
     <p>Even if you're a year out, an early conversation pays off. Let's talk.</p>
     <a class="btn btn-orange" href="#contact">Request a seller consult</a></div></section>
-  </main>
+  </section>
 
   <!-- ================= NEIGHBORHOODS ================= -->
-  <main class="page" data-page="neighborhoods" hidden>
+  <section class="page" data-page="neighborhoods" hidden>
   <div class="phead"><span class="eyebrow">Neighborhoods</span>
     <h1>Explore Charlotte &amp; North Carolina</h1>
     <p>We're based in Charlotte and work with buyers and sellers statewide. Start with a few of the areas we know best. Full neighborhood guides are on the way.</p></div>
@@ -795,10 +795,10 @@ export const HOME_HTML = `<div id="scr">
       <p>We cover buyers and sellers across North Carolina. Tell us where you're headed.</p>
       <a class="btn btn-orange" href="#contact">Ask about your area</a></div>
   </section>
-  </main>
+  </section>
 
   <!-- ================= ABOUT ================= -->
-  <main class="page" data-page="about" hidden>
+  <section class="page" data-page="about" hidden>
   <div class="phead"><span class="eyebrow">About us</span>
     <h1>A Charlotte brokerage that keeps it personal</h1>
     <p>Southern Cities Realty is a boutique residential brokerage based in Charlotte, helping buyers and sellers across North Carolina. No big-franchise machine, just brokers who know these markets and answer their own phones.</p></div>
@@ -833,10 +833,10 @@ export const HOME_HTML = `<div id="scr">
   <section class="sec"><div class="finalcta reveal"><h2>Let's find your place</h2>
     <p>Buying, selling, or just exploring, we'd love to help.</p>
     <a class="btn btn-orange" href="#contact">Get in touch</a></div></section>
-  </main>
+  </section>
 
   <!-- ================= CONTACT ================= -->
-  <main class="page" data-page="contact" hidden>
+  <section class="page" data-page="contact" hidden>
   <div class="phead"><span class="eyebrow">Contact</span>
     <h1>Let's talk about your move</h1>
     <p>Tell us what you're thinking. We'll get back to you quickly, usually the same day.</p></div>
@@ -859,7 +859,7 @@ export const HOME_HTML = `<div id="scr">
       </div>
     </div>
   </section>
-  </main>
+  </section>
 
   <footer>
     <div class="fgrid">
