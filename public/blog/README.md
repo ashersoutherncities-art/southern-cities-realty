@@ -113,3 +113,9 @@ Original editorial SVG diagrams. No third-party assets or actual properties depi
 - north-carolina-rental-purchase-financed-property-reserves.svg
 - charlotte-conditional-zoning-approved-site-plan-before-buying.svg
 - north-carolina-home-insurance-claims-history-before-buying.svg
+
+### December 12, 2026
+Original conceptual vector diagrams. No third-party assets or depictions of real properties.
+- north-carolina-fha-amendatory-clause-low-appraisal.svg
+- shared-driveway-maintenance-before-buying-north-carolina.svg
+- charlotte-mecklenburg-school-surplus-land-buyer-screen.svg
