@@ -6,6 +6,7 @@ import { Analytics } from '@vercel/analytics/react'
 import { AreasDropdown } from './AreasDropdown'
 import { MobileNav } from './MobileNav'
 import { ChatWidget } from './chat-widget'
+import SkipToContent from './SkipToContent'
 import './globals.css'
 
 const fraunces = Fraunces({
@@ -213,8 +214,9 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${fraunces.variable} ${manrope.variable}`}>
       <body className="bg-cream-50 font-body text-slate-900 antialiased">
+        <SkipToContent />
         <Header />
-        <main>{children}</main>
+        <main id="main-content" tabIndex={-1}>{children}</main>
         <Footer />
         <Analytics />
         <ChatWidget />
