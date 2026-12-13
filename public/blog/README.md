@@ -119,3 +119,9 @@ Original conceptual vector diagrams. No third-party assets or depictions of real
 - north-carolina-fha-amendatory-clause-low-appraisal.svg
 - shared-driveway-maintenance-before-buying-north-carolina.svg
 - charlotte-mecklenburg-school-surplus-land-buyer-screen.svg
+
+### December 13, 2026
+Original conceptual editorial vector diagrams. No third-party assets or actual properties depicted.
+- charlotte-community-land-trust-homebuyer-ground-lease.svg
+- north-carolina-expired-development-permit-vested-rights-buyer.svg
+- north-carolina-walkout-basement-comparable-sales-appraisal.svg
