@@ -125,3 +125,5 @@ Original conceptual editorial vector diagrams. No third-party assets or actual p
 - charlotte-community-land-trust-homebuyer-ground-lease.svg
 - north-carolina-expired-development-permit-vested-rights-buyer.svg
 - north-carolina-walkout-basement-comparable-sales-appraisal.svg
+
+December 14, 2026: original conceptual vector illustrations for the HELOC draw/repayment timeline, NC tax-sale report and upset bid, and owner-occupied historic rehabilitation cost records. All use original geometric shapes; no property or third-party imagery.

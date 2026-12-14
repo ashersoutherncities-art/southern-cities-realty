@@ -368,5 +368,8 @@ export const blogImages: Record<string,BlogImage> = {
   "charlotte-mecklenburg-school-surplus-land-buyer-screen": {"src": "/blog/charlotte-mecklenburg-school-surplus-land-buyer-screen.svg", "alt": "A conceptual parcel map with a road entrance and overlapping flood and buffer overlays."},
   "charlotte-community-land-trust-homebuyer-ground-lease": {"src": "/blog/charlotte-community-land-trust-homebuyer-ground-lease.svg", "alt": "An illustrated home above a separate land parcel beside a ground lease and resale calculation."},
   "north-carolina-expired-development-permit-vested-rights-buyer": {"src": "/blog/north-carolina-expired-development-permit-vested-rights-buyer.svg", "alt": "A site plan alongside permit documents and a timeline of issuance, extension and review."},
-  "north-carolina-walkout-basement-comparable-sales-appraisal": {"src": "/blog/north-carolina-walkout-basement-comparable-sales-appraisal.svg", "alt": "A hillside house in cross-section with an upper floor and a separately colored walk-out basement."}
+  "north-carolina-walkout-basement-comparable-sales-appraisal": {"src": "/blog/north-carolina-walkout-basement-comparable-sales-appraisal.svg", "alt": "A hillside house in cross-section with an upper floor and a separately colored walk-out basement."},
+  "heloc-draw-period-payment-reset-north-carolina": {"src":"/blog/heloc-draw-period-payment-reset-north-carolina.svg","alt":"A timeline showing a home equity credit line turning into scheduled repayments."},
+  "north-carolina-tax-foreclosure-upset-bid-buyer-checklist": {"src":"/blog/north-carolina-tax-foreclosure-upset-bid-buyer-checklist.svg","alt":"A court filing and a stepped bid chart for a tax foreclosure sale."},
+  "north-carolina-owner-occupied-historic-rehab-tax-credit": {"src":"/blog/north-carolina-owner-occupied-historic-rehab-tax-credit.svg","alt":"A historic house beside a separate record of eligible restoration costs."}
 }
