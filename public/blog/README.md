@@ -127,3 +127,5 @@ Original conceptual editorial vector diagrams. No third-party assets or actual p
 - north-carolina-walkout-basement-comparable-sales-appraisal.svg
 
 December 14, 2026: original conceptual vector illustrations for the HELOC draw/repayment timeline, NC tax-sale report and upset bid, and owner-occupied historic rehabilitation cost records. All use original geometric shapes; no property or third-party imagery.
+
+December 15, 2026: original conceptual editorial vectors for the rent-or-buy cost worksheet, cemetery/access site sketch, and reverse-mortgage estate file. No property or third-party imagery.

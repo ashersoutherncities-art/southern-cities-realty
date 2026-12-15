@@ -371,5 +371,8 @@ export const blogImages: Record<string,BlogImage> = {
   "north-carolina-walkout-basement-comparable-sales-appraisal": {"src": "/blog/north-carolina-walkout-basement-comparable-sales-appraisal.svg", "alt": "A hillside house in cross-section with an upper floor and a separately colored walk-out basement."},
   "heloc-draw-period-payment-reset-north-carolina": {"src":"/blog/heloc-draw-period-payment-reset-north-carolina.svg","alt":"A timeline showing a home equity credit line turning into scheduled repayments."},
   "north-carolina-tax-foreclosure-upset-bid-buyer-checklist": {"src":"/blog/north-carolina-tax-foreclosure-upset-bid-buyer-checklist.svg","alt":"A court filing and a stepped bid chart for a tax foreclosure sale."},
-  "north-carolina-owner-occupied-historic-rehab-tax-credit": {"src":"/blog/north-carolina-owner-occupied-historic-rehab-tax-credit.svg","alt":"A historic house beside a separate record of eligible restoration costs."}
+  "north-carolina-owner-occupied-historic-rehab-tax-credit": {"src":"/blog/north-carolina-owner-occupied-historic-rehab-tax-credit.svg","alt":"A historic house beside a separate record of eligible restoration costs."},
+  "rent-versus-buy-hold-period-north-carolina": {"src":"/blog/rent-versus-buy-hold-period-north-carolina.svg","alt":"A pair of ledgers compares renting and buying, with a third small card for the end-of-hold equity calculation."},
+  "north-carolina-land-family-cemetery-access-before-buying": {"src":"/blog/north-carolina-land-family-cemetery-access-before-buying.svg","alt":"An illustrative parcel sketch shows a marked cemetery area, visitor path, and separate proposed construction access."},
+  "north-carolina-inherited-home-reverse-mortgage-hecm-payoff": {"src":"/blog/north-carolina-inherited-home-reverse-mortgage-hecm-payoff.svg","alt":"A home outline beside an estate document and a calendar, illustrating the reverse mortgage payoff review."}
 }
