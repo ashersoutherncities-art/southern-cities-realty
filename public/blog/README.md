@@ -131,3 +131,5 @@ December 14, 2026: original conceptual vector illustrations for the HELOC draw/r
 December 15, 2026: original conceptual editorial vectors for the rent-or-buy cost worksheet, cemetery/access site sketch, and reverse-mortgage estate file. No property or third-party imagery.
 
 December 16, 2026: original conceptual editorial vectors for a delayed-financing paper trail, title commitment exceptions, and a due diligence extension decision. No real property or third-party imagery.
+
+December 17, 2026: Original editorial diagrams (booking calendar, sewer camera, and debt/title documents) for north-carolina-vacation-rental-sale-existing-reservations, charlotte-home-sewer-scope-before-buying, north-carolina-seller-financing-existing-mortgage-due-on-sale. These are conceptual illustrations, not real properties or records.
