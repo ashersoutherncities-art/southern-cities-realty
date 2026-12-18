@@ -380,5 +380,8 @@ export const blogImages: Record<string,BlogImage> = {
   "north-carolina-due-diligence-extension-before-deadline":{"src":"/blog/north-carolina-due-diligence-extension-before-deadline.svg","alt":"An inspection scheduling board with a marked deadline, an extension document and a decision checkpoint."},
   "north-carolina-vacation-rental-sale-existing-reservations": {"src":"/blog/north-carolina-vacation-rental-sale-existing-reservations.svg","alt":"An illustrated booking calendar, key and two reservation cards at a property handoff."},
   "charlotte-home-sewer-scope-before-buying": {"src":"/blog/charlotte-home-sewer-scope-before-buying.svg","alt":"A side-view illustration of a house drain, a camera cable and a public sewer line."},
-  "north-carolina-seller-financing-existing-mortgage-due-on-sale": {"src":"/blog/north-carolina-seller-financing-existing-mortgage-due-on-sale.svg","alt":"An illustrated property deed beside separate cards for the existing mortgage and proposed seller note."}
+  "north-carolina-seller-financing-existing-mortgage-due-on-sale": {"src":"/blog/north-carolina-seller-financing-existing-mortgage-due-on-sale.svg","alt":"An illustrated property deed beside separate cards for the existing mortgage and proposed seller note."},
+  "albemarle-sidewalk-fee-in-lieu-development-budget": {"src":"/blog/albemarle-sidewalk-fee-in-lieu-development-budget.svg","alt":"Conceptual site plan with a dashed sidewalk corridor along the street and a separate cost worksheet."},
+  "fannie-mae-value-acceptance-appraisal-waiver-homebuyer": {"src":"/blog/fannie-mae-value-acceptance-appraisal-waiver-homebuyer.svg","alt":"An illustrated home beside two separate cards representing lender valuation and the buyer’s inspection."},
+  "north-carolina-townhome-condo-versus-owned-lot": {"src":"/blog/north-carolina-townhome-condo-versus-owned-lot.svg","alt":"Two visually similar attached homes with different highlighted ownership boundaries."}
 }
