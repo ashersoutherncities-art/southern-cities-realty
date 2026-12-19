@@ -108,8 +108,8 @@ export function HomeValueForm() {
             )}
           </button>
           <p className="mt-4 text-xs leading-6 text-slate-500">
-            Instant estimate from live market data. Not an appraisal — for an exact number, get a free
-            CMA from a licensed broker.
+            Automated estimates depend on available data and aren&rsquo;t appraisals. For a closer look,
+            request a free CMA from a licensed broker.
           </p>
         </form>
       ) : stage === 'no-estimate' ? (

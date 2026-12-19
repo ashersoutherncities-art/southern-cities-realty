@@ -5,7 +5,7 @@ import { HomeValueForm } from './HomeValueForm'
 export const metadata: Metadata = {
   title: "What's My Home Worth?",
   description:
-    'Get an instant home value estimate for your North Carolina property, then a free, no-obligation CMA from a licensed Charlotte broker backed by a licensed general contractor.',
+    'Request a free North Carolina home valuation. See an automated estimate when available or ask a licensed Charlotte broker for a no-obligation comparative market analysis.',
   alternates: { canonical: '/sell' },
 }
 
@@ -13,7 +13,7 @@ const WHY = [
   {
     icon: LineChart,
     t: 'Real comps, not guesswork',
-    s: 'We blend two independent valuation models, then check them against what’s actually moving in your neighborhood.',
+    s: 'An automated estimate is a starting point. For a comparative market analysis (CMA), a broker reviews relevant neighborhood sales and your home’s features.',
   },
   {
     icon: Hammer,
@@ -28,7 +28,7 @@ const WHY = [
 ]
 
 const STEPS = [
-  { n: '01', title: 'Get your instant estimate', body: 'Type your address above for a free, no-obligation value range in seconds.' },
+  { n: '01', title: 'Check for an automated estimate', body: 'Enter your address above for a free value range when data is available. If no estimate is available, you can still request a broker CMA.' },
   { n: '02', title: 'Get a broker-backed CMA', body: 'Leave your info and a licensed broker pulls real comps and refines the number by hand.' },
   { n: '03', title: 'List with confidence', body: 'If you decide to sell, we price it right, market it well, and negotiate hard on your behalf.' },
 ]
@@ -36,11 +36,11 @@ const STEPS = [
 const FAQ = [
   {
     q: 'Is this a real appraisal?',
-    a: 'No — it’s an automated estimate blending two independent valuation models (RentCast and HouseCanary) against recent local sales. It’s a strong starting point, not a substitute for an appraisal or a broker’s in-person CMA.',
+    a: 'No. The tool can compare RentCast and HouseCanary when both return a value. If only one returns a value, it uses that source without a cross-check. If neither returns a value, you can still request a free broker CMA.',
   },
   {
-    q: 'Why do the two estimates sometimes disagree?',
-    a: 'Automated models can miss renovations, condition issues, or thin comps in your area. When they disagree by more than a few percent, we flag it and recommend a human CMA before you rely on the number.',
+    q: 'Why might automated estimates disagree?',
+    a: 'Models can weigh nearby sales and property details differently. They can also miss updates or condition. A broker CMA can help you interpret the available evidence; it is not an appraisal or a guaranteed sale price.',
   },
   {
     q: 'Does this cost anything?',
@@ -63,8 +63,8 @@ export default function SellPage() {
               What&rsquo;s your home worth?
             </h1>
             <p className="mt-5 max-w-xl text-base leading-8 text-white/75 md:text-lg">
-              Get an instant estimate blending two independent valuation models, then a free, honest
-              CMA from a Charlotte broker who&rsquo;s also a licensed general contractor.
+              Start with a free automated estimate when available, or request a free CMA from a Charlotte
+              broker who&rsquo;s also a licensed general contractor.
             </p>
             <div className="mt-8 flex flex-wrap gap-3 text-sm text-white/70">
               <span className="rounded-full border border-white/15 bg-white/5 px-4 py-2">No obligation</span>
