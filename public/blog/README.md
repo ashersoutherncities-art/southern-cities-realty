@@ -139,3 +139,9 @@ December 18, 2026: Original editorial vectors for Albemarle sidewalk planning, a
 December 19, 2026: Original editorial diagrams for the tenant deposit handoff, a mapped flood boundary and a home footprint, and separate mortgage qualification and operating ledgers. These illustrations depict no real properties or documents.
 
 December 20, 2026: Original conceptual vector illustrations of airport noise contours and listening checks, inherited-property documents, and stormwater maintenance access. These are not real maps, property records or photos.
+
+### December 21, 2026
+
+- `north-carolina-roof-replacement-cost-actual-cash-value.svg`: original Southern Cities Realty conceptual vector illustration. No third-party assets or property representation.
+- `fha-flip-resale-date-north-carolina-homebuyer.svg`: original Southern Cities Realty conceptual vector illustration. No third-party assets or property representation.
+- `north-carolina-closing-signing-recording-keys.svg`: original Southern Cities Realty conceptual vector illustration. No third-party assets or property representation.

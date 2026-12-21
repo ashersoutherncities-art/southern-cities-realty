@@ -389,5 +389,8 @@ export const blogImages: Record<string,BlogImage> = {
   "fannie-mae-rental-income-purchase-qualification-north-carolina": {"src": "/blog/fannie-mae-rental-income-purchase-qualification-north-carolina.svg", "alt": "Two separate illustrated ledgers compare lender qualifying rent with a rental owner’s operating budget."},
   "charlotte-airport-noise-map-homebuyer": {"src": "/blog/charlotte-airport-noise-map-homebuyer.svg", "alt": "A conceptual house and flight path on a contour map, with an inset listening checklist."},
   "north-carolina-inherited-house-sale-signing-authority": {"src": "/blog/north-carolina-inherited-house-sale-signing-authority.svg", "alt": "Conceptual deed, estate papers and a signature line arranged beside a house outline."},
-  "charlotte-private-stormwater-control-measure-buying-property": {"src": "/blog/charlotte-private-stormwater-control-measure-buying-property.svg", "alt": "Conceptual stormwater pond with a dashed maintenance access route and a nearby parking area."}
+  "charlotte-private-stormwater-control-measure-buying-property": {"src": "/blog/charlotte-private-stormwater-control-measure-buying-property.svg", "alt": "Conceptual stormwater pond with a dashed maintenance access route and a nearby parking area."},
+  "north-carolina-roof-replacement-cost-actual-cash-value": {"src": "/blog/north-carolina-roof-replacement-cost-actual-cash-value.svg", "alt": "An illustrated older roof beside two insurance payout cards with different shaded amounts."},
+  "fha-flip-resale-date-north-carolina-homebuyer": {"src": "/blog/fha-flip-resale-date-north-carolina-homebuyer.svg", "alt": "A house with a renovation paint roller beside a calendar with two separate date markers."},
+  "north-carolina-closing-signing-recording-keys": {"src": "/blog/north-carolina-closing-signing-recording-keys.svg", "alt": "A signed form, recording stamp and key arranged as separate closing-day steps."}
 }

@@ -5829,5 +5829,167 @@ export const articles:Article[] = [
   {"slug": "fannie-mae-rental-income-purchase-qualification-north-carolina", "title": "Buying a North Carolina rental? The rent that qualifies you isn’t your cash flow", "description": "See how Fannie Mae’s purchase calculation works, why management history matters, and what to give the lender before you offer.", "category": "Financing", "tags": ["rental income", "Fannie Mae", "mortgage qualification", "North Carolina"], "sections": [{"title": "Give the lender both the market rent evidence and the lease", "paragraphs": ["For a one- to four-unit investment property purchase under Fannie Mae’s Selling Guide, the lender obtains the applicable comparable rent schedule or small residential income property appraisal report, along with an executed lease if one transfers. If the lease is above what market evidence supports, do not assume the lender will qualify you at the lease figure. Ask which rent figure it will use and what proof of your current housing payment it needs."], "source": "https://selling-guide.fanniemae.com/sel/b3-3.8-02/rental-income-subject-property", "sourceLabel": "Fannie Mae Selling Guide: rental income from the property securing the loan"}, {"title": "Work the qualifying math in one line", "paragraphs": ["For the purchase calculation, multiply supported gross monthly rent by 75%, then subtract principal, interest, taxes, insurance and applicable association dues. At $2,000 of supported rent and a $1,400 monthly housing cost, the calculation is $2,000 × 75% − $1,400 = $100. For an investment property, with at least 12 months of qualifying management experience the lender may use the positive amount in qualifying; with less experience, rent generally offsets the property payment only. A negative result counts in the debt-to-income calculation. If your payment were $1,600 instead, the same example would show a $100 shortfall."], "source": "https://selling-guide.fanniemae.com/sel/b3-3.8-02/rental-income-subject-property", "sourceLabel": "Fannie Mae Selling Guide: qualifying calculation and experience rules"}, {"title": "Run your operating budget separately", "paragraphs": ["The lender’s 75% calculation is not a reserve budget. For your own decision, model cash collected, vacancy, repairs, larger replacements, insurance, taxes, management and financing. Then test what happens if closing and first rent are a month apart. Ask for a property-specific underwriting worksheet before relying on rental income to support the offer. This guide describes a Fannie Mae purchase; refinance and other loan programs can use different rules."]}], "checklist": ["Ask for the rent figure and documents the lender will accept.", "Confirm what counts as management experience.", "Run monthly operating cash flow separately from loan qualification.", "Test a delayed first payment and a major repair before setting your offer ceiling."], "caveat": "Illustrative financing education, not a loan quote, underwriting decision or investment advice. Confirm the applicable program, figures and documentation with your lender.", "date": "2026-12-19", "readTime": "2 min read"},
   {"slug": "charlotte-airport-noise-map-homebuyer", "title": "Buying near Charlotte Douglas? Check the noise map, then visit the house", "description": "Use Charlotte Douglas noise contours, the flight tracker and two targeted visits to evaluate a specific address.", "category": "Local Planning", "tags": ["Charlotte", "airport noise", "homebuying", "due diligence"], "sections": [{"title": "Look up the address on two different maps", "paragraphs": ["Start with the exact address and parcel, not distance to the airport terminal. Charlotte Douglas International Airport publishes both a noise disclosure overlay map and noise exposure contours. They are different tools: a disclosure boundary is not a measurement of what you will hear on the back patio. Note the layer name, the map’s study or projection year and the parcel’s location. If a line appears to cut through or run along the lot, ask the appropriate local office to verify it instead of relying on the width of a line on your screen."], "source": "https://www.cltairport.com/community/noise/noise-reports-maps/maps/", "sourceLabel": "Charlotte Douglas: overlay, noise contour and flight track maps"}, {"title": "An annual average cannot tell you what a Tuesday sounds like", "paragraphs": ["The Federal Aviation Administration uses Day-Night Average Sound Level (DNL) to describe cumulative noise exposure. It gives nighttime events more weight. An address outside a mapped contour is not necessarily quiet, and two places with a similar average can experience very different patterns of individual events. Treat the contour as a screening tool, not an indoor reading, a promise about future flight paths or an estimate of a price discount."], "source": "https://www.faa.gov/regulations_policies/policy_guidance/noise/basics", "sourceLabel": "Federal Aviation Administration: what noise averages and contours describe"}, {"title": "Recreate the hours that matter to you", "paragraphs": ["Visit once during an ordinary weekday and again during the hours you are most sensitive to noise, such as dinner outside or early morning. With permission, listen from the bedroom, work area and yard. Compare windows closed and open. Note which brief sounds interrupt a conversation and which are just background. If aircraft are overhead, note the time and review the airport’s public flight tracker later. A quiet tour is one observation, especially when runway use can vary."], "source": "https://www.cltairport.com/community/noise/flight-tracker-and-noise-complaint/", "sourceLabel": "Charlotte Douglas: public flight tracker"}, {"title": "Ask for property-specific records before pricing mitigation", "paragraphs": ["If the seller mentions sound-insulating windows, an airport program or a restriction, request documentation and ask your closing attorney to review any recorded instruments. Charlotte Douglas describes its soundproofing program separately; inclusion in a contour alone is not a promise of eligibility. For a price decision, ask your broker to compare similar homes with similar exposure where good evidence exists. If it does not, keep personal tolerance and market value separate rather than making up a percentage adjustment."], "source": "https://www.cltairport.com/community/noise/part-150-and-home-soundproofing/", "sourceLabel": "Charlotte Douglas: Part 150 and home soundproofing"}], "checklist": ["Save the parcel, overlay name, and contour date.", "Visit at two times and listen from the rooms and outdoor space you will use.", "Keep seller soundproofing records separate from program eligibility.", "Ask your attorney about parcel-specific notices or recorded restrictions."], "caveat": "This is a buyer’s screening guide, not a noise study, disclosure determination, or valuation. Verify address-specific questions with airport staff, local officials and your closing attorney.", "date": "2026-12-20", "readTime": "2 min read"},
   {"slug": "north-carolina-inherited-house-sale-signing-authority", "title": "Selling an inherited house in North Carolina: verify who can sign first", "description": "Give your closing attorney the deed, estate records and signer questions before you set a closing date.", "category": "Selling", "tags": ["inherited property", "estate", "title", "North Carolina"], "sections": [{"title": "Begin with the deed, not the family’s point of contact", "paragraphs": ["The person who has the keys or handles the family’s calls is not necessarily the person who can sign the contract or deed. Find the last recorded deed and send it to a North Carolina closing attorney. Say whether any named owner has died and whether anyone believes the property was held jointly, by a trust or by an entity. A tax bill can help match the parcel but it is not a substitute for a title review. Record the county, parcel number and estate file number if one exists."], "source": "https://www.nccourts.gov/help-topics/wills-and-estates/estates", "sourceLabel": "North Carolina Judicial Branch: estates, trusts and survivorship"}, {"title": "Separate inheritance from authority to act", "paragraphs": ["North Carolina law distinguishes title to land from title to personal assets during estate administration. Under G.S. 28A-15-2, title to a decedent’s real estate generally vests in heirs at death or, for land devised under a valid probated will, in the devisees with effect relating back to death, subject to statutory provisions. Letters testamentary or of administration establish who serves as the personal representative. They do not, by themselves, answer how this particular property will be conveyed or who else needs to sign."], "source": "https://ncleg.gov/enactedlegislation/statutes/html/bysection/chapter_28a/gs_28a-15-2.html", "sourceLabel": "North Carolina law: passage of title under G.S. 28A-15-2"}, {"title": "Check whether a separate sale authority is needed", "paragraphs": ["If a sale is needed to pay estate debts or claims, G.S. 28A-15-1 describes when a court proceeding is required and an exception for a sale authorized by the will. Do not decide which path applies based on a relative’s summary. Get the filed will and any orders to counsel; flag an estate that was opened in another state, a second death in the chain of title, unresolved heirs or a reported creditor claim. Ask what remains missing and what can be handled in parallel."], "source": "https://ncleg.gov/enactedlegislation/statutes/html/bysection/chapter_28a/gs_28a-15-1.html", "sourceLabel": "North Carolina law: real estate sales for payment of estate debts"}, {"title": "Build the transaction calendar after reviewing the signing path", "paragraphs": ["Ask for two answers in writing: who should sign the listing or purchase agreement, and who must execute or join in the deed. They are distinct questions. If someone is hard to reach or an order is outstanding, put a name and next date next to each dependency instead of treating closing as a fixed date. Keep any payoff, occupancy agreement and distribution of proceeds on separate tracks with the attorney. Avoid promising proceeds or asking family members to self-certify that title is clear."], "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_28A/Article_17.html", "sourceLabel": "North Carolina law: procedures affecting sales of a decedent’s real property"}], "checklist": ["Send the last recorded deed and parcel information to counsel.", "Gather estate case numbers, a copy of the filed will, letters and relevant orders if available.", "Confirm contract signers and deed signers separately.", "Set a closing target only after the attorney identifies remaining dependencies."], "caveat": "General education, not legal advice or a determination of ownership or sale authority. An attorney should review the recorded deed, estate file and transaction before anyone relies on a signer or a date.", "date": "2026-12-20", "readTime": "2 min read"},
-  {"slug": "charlotte-private-stormwater-control-measure-buying-property", "title": "Buying a Charlotte property with a stormwater facility? Find out who maintains it", "description": "Read the recorded agreement, locate maintenance access, and check inspection history before pricing a Charlotte property.", "category": "Investing", "tags": ["Charlotte", "stormwater", "easements", "due diligence"], "sections": [{"title": "A pond on the plan is not just a view", "paragraphs": ["A stormwater control measure (SCM) is a permanent facility that treats stormwater runoff. It may look like a pond or landscaped area or be largely out of sight. Before turning a common-area feature into a selling point, find out whether an approved facility serves the subject site, where its components sit and which part of the property needs to stay accessible. On a resale or infill deal, do not assume a dry visit means the system is working or that an unused corner is buildable."], "source": "https://www.deq.nc.gov/about/divisions/energy-mineral-and-land-resources/stormwater/stormwater-program/stormwater-design-manual/scm-operation-maintenance", "sourceLabel": "North Carolina DEQ: operation and maintenance of stormwater controls"}, {"title": "Pull the recorded agreement and compare it to the plan", "paragraphs": ["Request the approved plan and permit information, recorded operation and maintenance declaration, easement exhibits and any transfer paperwork. Mark the facility and maintenance access route on your parcel sketch. Identify the named party, then ask whether that is still the owner or association responsible for the facility. Ask the closing attorney and local program to confirm whether a transfer or new documentation is needed. A facility on one parcel may serve others, and an easement by itself does not answer how costs are allocated."], "source": "https://www.charlottenc.gov/Services/Stormwater/Stormwater-Regulations/SCMmaintenance", "sourceLabel": "City of Charlotte: owner responsibilities, reporting and transfer forms"}, {"title": "Separate recurring upkeep from a one-time repair", "paragraphs": ["Ask for the most recent inspection and maintenance reports, open deficiencies, invoices and evidence that items marked complete were actually addressed. Put routine maintenance and required inspection costs on one line of your underwriting. Track known corrective work and a reserve for larger repairs separately. If an association is responsible, check its current budget and reserve balance, and ask how shortfalls have been handled. If records are missing, flag the cost as unknown and request a qualified inspection rather than entering zero."], "source": "https://www.charlottenc.gov/Services/Stormwater/Stormwater-Regulations/SCMmaintenance", "sourceLabel": "City of Charlotte: inspection and maintenance resources"}, {"title": "Check the facility against the new use you are buying for", "paragraphs": ["If your plan adds parking, paving, a fence, a shed or an addition, have the surveyor or civil engineer overlay the latest site sketch on the easements and approved drainage plan. Ask the permitting office which proposed changes require review. A simple closing-week handoff should show who will receive the inspection records, which report is due next, and who has access for repairs. Resolve any conflict with the buildable area before relying on the new use in your offer."], "source": "https://www.charlottenc.gov/files/sharedassets/city/v/2/services/stormwater/documents/regulations/scmdm/oct-2024/09-a-7-operation-and-maintenance.pdf", "sourceLabel": "City of Charlotte design manual: operation, maintenance and access easements"}], "checklist": ["Match the approved plan and recorded exhibits to the parcel.", "Confirm the current responsible party and any transfer steps.", "Review inspection dates, unresolved work and the reserve or repair budget.", "Overlay proposed improvements with the maintenance access route."], "caveat": "Educational guidance, not a facility inspection, permit decision or legal interpretation. Confirm the specific approved system, applicable program and recorded obligations with the agency, qualified inspector and closing attorney.", "date": "2026-12-20", "readTime": "2 min read"}
+  {"slug": "charlotte-private-stormwater-control-measure-buying-property", "title": "Buying a Charlotte property with a stormwater facility? Find out who maintains it", "description": "Read the recorded agreement, locate maintenance access, and check inspection history before pricing a Charlotte property.", "category": "Investing", "tags": ["Charlotte", "stormwater", "easements", "due diligence"], "sections": [{"title": "A pond on the plan is not just a view", "paragraphs": ["A stormwater control measure (SCM) is a permanent facility that treats stormwater runoff. It may look like a pond or landscaped area or be largely out of sight. Before turning a common-area feature into a selling point, find out whether an approved facility serves the subject site, where its components sit and which part of the property needs to stay accessible. On a resale or infill deal, do not assume a dry visit means the system is working or that an unused corner is buildable."], "source": "https://www.deq.nc.gov/about/divisions/energy-mineral-and-land-resources/stormwater/stormwater-program/stormwater-design-manual/scm-operation-maintenance", "sourceLabel": "North Carolina DEQ: operation and maintenance of stormwater controls"}, {"title": "Pull the recorded agreement and compare it to the plan", "paragraphs": ["Request the approved plan and permit information, recorded operation and maintenance declaration, easement exhibits and any transfer paperwork. Mark the facility and maintenance access route on your parcel sketch. Identify the named party, then ask whether that is still the owner or association responsible for the facility. Ask the closing attorney and local program to confirm whether a transfer or new documentation is needed. A facility on one parcel may serve others, and an easement by itself does not answer how costs are allocated."], "source": "https://www.charlottenc.gov/Services/Stormwater/Stormwater-Regulations/SCMmaintenance", "sourceLabel": "City of Charlotte: owner responsibilities, reporting and transfer forms"}, {"title": "Separate recurring upkeep from a one-time repair", "paragraphs": ["Ask for the most recent inspection and maintenance reports, open deficiencies, invoices and evidence that items marked complete were actually addressed. Put routine maintenance and required inspection costs on one line of your underwriting. Track known corrective work and a reserve for larger repairs separately. If an association is responsible, check its current budget and reserve balance, and ask how shortfalls have been handled. If records are missing, flag the cost as unknown and request a qualified inspection rather than entering zero."], "source": "https://www.charlottenc.gov/Services/Stormwater/Stormwater-Regulations/SCMmaintenance", "sourceLabel": "City of Charlotte: inspection and maintenance resources"}, {"title": "Check the facility against the new use you are buying for", "paragraphs": ["If your plan adds parking, paving, a fence, a shed or an addition, have the surveyor or civil engineer overlay the latest site sketch on the easements and approved drainage plan. Ask the permitting office which proposed changes require review. A simple closing-week handoff should show who will receive the inspection records, which report is due next, and who has access for repairs. Resolve any conflict with the buildable area before relying on the new use in your offer."], "source": "https://www.charlottenc.gov/files/sharedassets/city/v/2/services/stormwater/documents/regulations/scmdm/oct-2024/09-a-7-operation-and-maintenance.pdf", "sourceLabel": "City of Charlotte design manual: operation, maintenance and access easements"}], "checklist": ["Match the approved plan and recorded exhibits to the parcel.", "Confirm the current responsible party and any transfer steps.", "Review inspection dates, unresolved work and the reserve or repair budget.", "Overlay proposed improvements with the maintenance access route."], "caveat": "Educational guidance, not a facility inspection, permit decision or legal interpretation. Confirm the specific approved system, applicable program and recorded obligations with the agency, qualified inspector and closing attorney.", "date": "2026-12-20", "readTime": "2 min read"},
+  {
+    "slug": "north-carolina-roof-replacement-cost-actual-cash-value",
+    "title": "Buying a home with an older roof? Compare the roof coverage, not just the premium",
+    "description": "Ask how the proposed policy values roof damage and how much cash you may need before an insurer releases the rest of a covered claim.",
+    "category": "Ownership",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "tags": [
+      "roof insurance",
+      "replacement cost",
+      "actual cash value",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Start with the roof, not the dwelling limit",
+        "paragraphs": [
+          "Two quotes can show the same dwelling limit and give you different protection on the roof. Ask the agent to point to the declarations and every roof-specific endorsement, then confirm how each quote handles wind or hail damage. A quote’s headline coverage is not enough to settle which terms apply to this roof.",
+          "Give both agents the same address, roof age and documented repair history. If the seller says the roof is new, ask for the paid invoice and scope so you know whether the work was a full replacement or a repair. Ask whether unknown age or current condition changes underwriting or could require work for the policy to take effect."
+        ],
+        "source": "https://www.ncdoi.gov/index.php/consumers/homeowners-insurance/homebuyers-insurance-guide",
+        "sourceLabel": "NC Department of Insurance: Homebuyers’ Insurance Guide"
+      },
+      {
+        "title": "Separate replacement cost from actual cash value",
+        "paragraphs": [
+          "The North Carolina Department of Insurance describes replacement cost as the cost to repair or replace with comparable materials at current prices. Actual cash value takes depreciation into account. A covered replacement-cost loss may still begin with a payment based on depreciated value, with an additional payment after qualifying work and documentation. Check the actual policy’s limits, deadlines and proof requirements before treating that second payment as cash in hand."
+        ],
+        "source": "https://www.ncdoi.gov/consumers/homeowners-insurance/actual-cash-value-vs-replacement-cost-value",
+        "sourceLabel": "NC Department of Insurance: Actual cash value vs. replacement cost"
+      },
+      {
+        "title": "Run the same hypothetical loss on both quotes",
+        "paragraphs": [
+          "Suppose a covered roof loss costs $18,000 to repair, the insurer applies $7,000 of depreciation, and the applicable deductible is $2,000. In this simplified example, the initial actual-cash-value payment is $9,000. With replacement cost, if the full depreciation is recoverable after compliant replacement, total payments could reach $16,000; with actual cash value alone the example stops at $9,000. Neither number is a quote. Exclusions, roof schedules, limits and separate deductibles can change the result.",
+          "Put two figures in your buyer budget: the permanent share you may have to cover and the cash you might need temporarily while the claim is processed. A cheaper annual premium can be an acceptable trade if you can afford the difference, but that choice should be deliberate."
+        ]
+      },
+      {
+        "title": "Get a bindable answer before relying on it",
+        "paragraphs": [
+          "Ask the agent which terms would actually be offered at closing and whether roof documentation, an inspection or repairs are conditions. Share that answer with your lender if the coverage or deductible may affect loan approval. Keep the quote, endorsements and written answers together, and confirm that the final policy matches them."
+        ]
+      }
+    ],
+    "checklist": [
+      "Collect roof age, scope of replacement or repairs, and dated records.",
+      "Compare roof valuation, the applicable deductible, limits and exclusions line by line.",
+      "Ask when recoverable depreciation would be paid and what documentation is required.",
+      "Verify policy and lender requirements before counting on coverage."
+    ],
+    "caveat": "This is a comparison method, not an insurance coverage opinion or a claim estimate. Ask a licensed insurance professional to interpret the proposed forms for the specific property."
+  },
+  {
+    "slug": "fha-flip-resale-date-north-carolina-homebuyer",
+    "title": "Buying a recently flipped home with an FHA loan? Check the contract date first",
+    "description": "A North Carolina buyer’s checklist for ownership, resale timing and appraisal questions before committing money on a recently resold home.",
+    "category": "Financing",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "tags": [
+      "FHA",
+      "resale timing",
+      "appraisal",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "A later closing may not cure an early contract",
+        "paragraphs": [
+          "If your lender plans to use a Federal Housing Administration (FHA) mortgage and the seller recently bought the home, have the lender verify the acquisition and resale dates before you sign. The federal rule measures the resale using execution of the sales contract that will result in the FHA mortgage, not the date you plan to get the keys.",
+          "As a general rule, a resale 90 days or fewer after the seller acquired the property is ineligible for FHA insurance unless an exception applies. Ask the lender to confirm the actual date calculation and whether an exception is documented. Don’t treat a listing date, a renovation completion date or a scheduled closing as a substitute."
+        ],
+        "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol2/xhtml/CFR-2024-title24-vol2-sec203-37a.html",
+        "sourceLabel": "Federal property resale rule: 24 C.F.R. § 203.37a"
+      },
+      {
+        "title": "A second appraisal is a different question",
+        "paragraphs": [
+          "A resale in the 91-to-180-day window is not automatically ineligible. A sufficiently large price increase over the seller’s purchase price can require additional appraisal documentation. For example, a $250,000 resale after a $125,000 purchase is a 100% increase. Give the lender both numbers instead of assuming that the renovation budget will cancel the documentation requirement.",
+          "Ask the lender who orders any second appraisal, how it affects the calendar, and how a lower value would be handled. Keep your inspection and repair review separate. An appraisal for financing doesn’t tell you whether the contractor pulled permits or whether the work solves a problem you found."
+        ],
+        "source": "https://entp.hud.gov/sfohlp/f17albkhlp-2.6.cfm",
+        "sourceLabel": "HUD: FHA Connection appraisal guidance"
+      },
+      {
+        "title": "Verify the seller and assemble the improvement file",
+        "paragraphs": [
+          "Have the closing attorney verify the owner of record and flag any mismatch with the person or company signing the sale contract. The FHA rule generally requires purchase from the owner of record, with no assignment of the sales contract. For the value review, useful records include the renovation scope, invoices, permit history and condition photos; provide what the lender requests without inventing renovation costs."
+        ],
+        "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol2/xhtml/CFR-2024-title24-vol2-sec203-37a.html",
+        "sourceLabel": "Federal rule: owner-of-record requirement and exceptions"
+      },
+      {
+        "title": "Protect your decision deadline",
+        "paragraphs": [
+          "Ask your broker, lender and closing attorney to identify the date by which you need a reliable answer, given the contract you are considering. If the lender identifies a problem, get advice on lawful timing, documentation or other financing options before making a nonrefundable commitment. Don’t rewrite a date to make an ineligible transaction appear eligible."
+        ]
+      }
+    ],
+    "checklist": [
+      "Collect the most recent deed information and reported prior price.",
+      "Have your FHA lender confirm the acquisition and proposed contract dates before signing.",
+      "Ask whether additional appraisal work or an exception is relevant.",
+      "Keep price, financing and physical condition as separate decisions."
+    ],
+    "caveat": "This is a general FHA screening guide, not a lender determination or legal advice. Underwriting and exceptions depend on the specific transaction."
+  },
+  {
+    "slug": "north-carolina-closing-signing-recording-keys",
+    "title": "Signed at the attorney’s office? Here’s what still has to happen before you move in",
+    "description": "Build a North Carolina closing-day plan around funds, recording confirmation and the possession terms in your contract.",
+    "category": "Buying & Selling",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "tags": [
+      "closing",
+      "recording",
+      "possession",
+      "North Carolina"
+    ],
+    "sections": [
+      {
+        "title": "Put signing and recording on separate lines",
+        "paragraphs": [
+          "A 10 a.m. signing appointment tells you when to sign, not when the seller will be paid or the buyer can move a truck into the driveway. Build a closing-day plan with separate milestones: signatures complete, funds verified by the settlement agent, required documents recorded, and possession under the contract.",
+          "North Carolina’s Good Funds Settlement Act generally requires the settlement agent to verify eligible funds in trust or escrow before disbursement. It allows limited disbursement for recording and related charges, but generally bars other disbursements until the required deed and loan documents have been recorded. Ask the closing attorney how that sequence applies to your transaction."
+        ],
+        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_45A/GS_45A-4.html",
+        "sourceLabel": "North Carolina General Statutes § 45A-4: duty of settlement agent"
+      },
+      {
+        "title": "Ask who confirms each milestone",
+        "paragraphs": [
+          "Ask the attorney’s office whom to call for funding and recording status, and what the broker should wait for before coordinating a handoff. If the lender is still sending funds, or a signed document needs correction, a closing package can be at the attorney’s office without being ready to submit. Treat ‘sent for recording’ differently from confirmation that the instrument was recorded.",
+          "Before a Friday or holiday closing, ask your attorney about the actual local recording workflow and the backup plan if recording can’t be confirmed that day. An electronic submission isn’t a promise of same-day acceptance. Keep movers and other nonrefundable work flexible until the confirmation your team agreed to use."
+        ],
+        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_45A/GS_45A-4.html",
+        "sourceLabel": "North Carolina’s recording and disbursement statute"
+      },
+      {
+        "title": "Read the possession agreement for keys and access",
+        "paragraphs": [
+          "Recording is a closing milestone; possession depends on what you agreed to. Check the signed contract and any separate occupancy agreement. If the seller will stay, document the agreed departure time, access and key handoff. If a delay means the buyer wants early access, have the parties get advice before treating a verbal okay as permission to occupy.",
+          "Make one person responsible for relaying the confirmed handoff time to movers and contractors. Then transfer only the keys and access credentials that belong with the property. Keep the instruction to the movers simple: wait for our confirmation before unloading."
+        ]
+      },
+      {
+        "title": "Use a simple contingency plan",
+        "paragraphs": [
+          "If a buyer signs in the morning but the attorney can’t confirm recording that afternoon, do not assume the Friday signing time lets anyone enter. Ask the attorney and broker what is still open, confirm what the contract allows, and use the backup plan for the truck, lodging and existing keys. This is why a cancellable or movable booking can matter more than the cheapest truck slot."
+        ]
+      }
+    ],
+    "checklist": [
+      "Confirm signing, funds, recording and possession as distinct steps.",
+      "Get the attorney’s status contact and the recording fallback plan.",
+      "Check possession language before releasing keys or granting access.",
+      "Keep moving and delivery bookings flexible until the agreed handoff."
+    ],
+    "caveat": "This guide is educational. Have your North Carolina closing attorney interpret your signed contract and advise on any delay or possession change."
+  }
 ]
