@@ -98,6 +98,31 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* SHARED CORE VALUE */}
+      <section aria-labelledby="property-ownership-value" className="border-b border-slate-200/70 bg-white/70 py-14 md:py-18">
+        <div className="page-shell grid gap-5 lg:grid-cols-[0.9fr_1.1fr] lg:items-start lg:gap-10">
+          <div>
+            <p className="section-label">A Southern Cities Enterprises core value</p>
+            <h2 id="property-ownership-value" className="section-title mt-3">
+              More ways to build wealth through real property.
+            </h2>
+          </div>
+          <div className="space-y-4 text-base leading-8 text-slate-600">
+            <p>
+              We believe more people should have the chance to build wealth through property
+              ownership. For buyers, that starts with understanding what ownership will really
+              cost. For owners, it means weighing whether to keep, improve, or sell the property
+              they already have.
+            </p>
+            <p>
+              Sometimes two neighboring properties have options that neither has on its own.
+              Where that looks possible, each owner should be able to weigh the costs and benefits
+              privately. A conversation starts only if both owners want one.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* BROKER PROFILES */}
       {brokers.map((b, i) => (
         <section key={b.name} className={i % 2 === 1 ? 'bg-white/60' : ''}>
